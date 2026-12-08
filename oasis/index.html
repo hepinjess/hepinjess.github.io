@@ -61,6 +61,7 @@
   /* practices */
   .practices { padding-top: 128px; padding-bottom: 144px; }
   .practices header { margin-bottom: 64px; }
+  .practices .lede { max-width: 600px; margin: 22px auto 0; font-family: 'Cormorant Garamond', serif; font-size: 22px; line-height: 1.55; }
   .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 32px; }
   .pcard { position: relative; aspect-ratio: 3 / 4; overflow: hidden; color: var(--light); }
   .pcard > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
@@ -83,13 +84,6 @@
   .pcard .item b { font-size: 13px; font-weight: 400; letter-spacing: .12em; text-transform: uppercase; }
   .pcard .item span { font-size: 15px; line-height: 1.6; }
 
-  /* daily flow */
-  .flow { max-width: 880px; margin: 0 auto; padding: 128px 24px; }
-  .flow header { margin-bottom: 52px; }
-  .flow .row { display: grid; grid-template-columns: 180px 1fr; gap: 24px; padding: 22px 0; border-top: 1px solid var(--line); }
-  .flow .row:last-child { border-bottom: 1px solid var(--line); }
-  .flow .row span:first-child { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 24px; }
-  .flow .row span:last-child { font-size: 16px; line-height: 1.7; }
 
   /* place */
   .place { background: rgba(91,52,67,.06); padding: 128px 0; }
@@ -100,6 +94,7 @@
   .text .label { margin: 0; }
   .text p { margin: 0; font-size: 17px; line-height: 1.8; }
   .text .soft { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 25px; line-height: 1.5; }
+  .split + .split { margin-top: 96px; padding-top: 96px; border-top: 1px solid var(--line); }
   .text hr { width: 100%; height: 1px; border: 0; margin: 18px 0; background: var(--line); }
 
   /* team */
@@ -182,9 +177,10 @@
   footer .links { display: flex; gap: 28px; flex-wrap: wrap; }
 
   @media (max-width: 640px) {
-    .flow .row { grid-template-columns: 1fr; gap: 4px; }
     .faq details p { padding-right: 0; }
     .wrap { padding-left: 22px; padding-right: 22px; }
+    .split { gap: 36px; }
+    .split + .split { margin-top: 64px; padding-top: 64px; }
   }
 </style>
 </head>
@@ -231,7 +227,8 @@
 <section id="practices" class="wrap practices">
   <header class="center">
     <p class="label">The merging rivers</p>
-    <h2 class="h2">The Practices</h2>
+    <h2 class="h2">Practices &amp; the Flow of Days</h2>
+    <p class="lede">Our days are woven from these practices, with spacious time to rest in between and room for the unexpected to emerge. We begin with a shared breakfast, rest through the heat of the day, and gather again at dinner.</p>
     <p class="hint">Tap a card to read more</p>
   </header>
   <div class="cards">
@@ -297,34 +294,22 @@
 
 <img class="break" src="../media/oasis/break-sand.webp" alt="Sand, stone and water under an evening sky" loading="lazy" style="object-position: center 55%">
 
-<section class="flow">
-  <header class="center">
-    <p class="label">Daily flow</p>
-    <h2 class="h2">A spacious day</h2>
-  </header>
-  <div>
-    <div class="row"><span>Morning</span><span>Community breakfast · practice</span></div>
-    <div class="row"><span>Midday</span><span>Lunch from the home kitchen</span></div>
-    <div class="row"><span>Afternoon</span><span>Rest · practice</span></div>
-    <div class="row"><span>Evening</span><span>Dinner · gathering</span></div>
-  </div>
-</section>
-
 <section id="place" class="place">
   <div class="wrap split">
-    <div class="stack">
-      <img src="../media/oasis/place-pool.webp" alt="A green pool held by white rock at El Refugio" loading="lazy">
-      <img src="../media/oasis/place-horses.webp" alt="Horses grazing in a sandy arroyo beneath palms and mountains" loading="lazy">
-    </div>
+    <img src="../media/oasis/place-pool.webp" alt="A green pool held by white rock at El Refugio" loading="lazy">
     <div class="text">
       <p class="label">The place</p>
       <h2 class="h2">El Refugio</h2>
       <p>A family-run eco-ranch in San Dionisio Canyon, high in the Sierra de la Laguna, a UNESCO biosphere reserve. Ranchero families have tended this land for generations: an organic garden, shade of mango trees, natural pools along the arroyo, and ancient cave paintings in the canyon nearby.</p>
-      <hr>
+    </div>
+  </div>
+  <div class="wrap split">
+    <div class="text">
       <p class="label">A walk with the guardian</p>
       <p>One afternoon, we are honoured to invite the guardian of El Refugio to walk with us through the history of the ranch and the ecology of the canyon.</p>
       <p class="soft">We will inherit the story of the place, and ripple it outwards.</p>
     </div>
+    <img src="../media/oasis/place-horses.webp" alt="Horses grazing in a sandy arroyo beneath palms and mountains" loading="lazy">
   </div>
 </section>
 
