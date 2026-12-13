@@ -96,9 +96,26 @@
   .person p { font-size: 16px; line-height: 1.65; }
 
   /* archive */
-  .archive { background: var(--mist); border-top: 1px solid var(--line); padding: clamp(64px, 7vw, 88px) 0; }
-  .archive .wrap { display: flex; flex-direction: column; gap: 12px; }
-  .archive p { max-width: 640px; font-size: 18px; line-height: 1.55; }
+  .archive { background: var(--mist); border-top: 1px solid var(--line); padding: clamp(72px, 8vw, 104px) 0 clamp(80px, 9vw, 120px); }
+  .arch-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px 64px; margin-bottom: 44px; }
+  .arch-head > div:first-child { display: flex; flex-direction: column; gap: 12px; max-width: 760px; }
+  .arch-head p { font-size: 18px; line-height: 1.55; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+  .filters button { min-height: 40px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--cobalt); background: transparent; color: var(--cobalt); font: 500 13px Inter, sans-serif; cursor: pointer; }
+  .filters button[aria-pressed="true"] { background: var(--cobalt); color: #f4f1ea; }
+  .masonry { columns: 3 280px; column-gap: 28px; }
+  .masonry > * { break-inside: avoid; margin: 0 0 36px; display: flex; flex-direction: column; gap: 10px; }
+  .masonry [hidden] { display: none; }
+  .cap { font-size: 12px; letter-spacing: .03em; }
+  .box { width: 100%; position: relative; }
+  .paper { background: #f4f1ea; box-shadow: 0 2px 10px rgba(18,48,95,.12); }
+  .playmark { position: absolute; left: 50%; top: 50%; margin: -28px 0 0 -28px; }
+  .jcard { background: var(--aqua); padding: 28px; gap: 14px !important; }
+  .jcard h3, .scard h3 { margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: 28px; line-height: 1.15; color: var(--cobalt); }
+  .scard { background: var(--cobalt); color: var(--pale); padding: 24px; gap: 16px !important; }
+  .scard h3 { color: #f4f1ea; }
+  .qcard { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 32px 4px; gap: 16px !important; }
+  .qcard p { font-family: 'Bodoni Moda', serif; font-style: italic; font-size: 30px; line-height: 1.25; color: var(--cobalt); }
 
   /* footer */
   footer { background: var(--mist); border-top: 1px solid var(--line); }
@@ -243,9 +260,31 @@
 
 <section class="archive" id="archive">
   <div class="wrap">
-    <span class="eyebrow">Research archive //</span>
-    <h2 class="h2">Tidal Archive</h2>
-    <p>Notes, scores, sounds and moving images gathered along the way. The archive opens with the first gathering in May.</p>
+    <div class="arch-head">
+      <div>
+        <span class="eyebrow">Research &amp; teaching archive //</span>
+        <h2 class="h2">Tidal Archive</h2>
+        <p>Years of moving between sea and studio. Notes, scores, sounds and moving images from Jess and Bethany's teaching and movement research.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter the archive">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="notes" aria-pressed="false">Notes</button>
+        <button type="button" data-filter="video" aria-pressed="false">Video</button>
+        <button type="button" data-filter="sound" aria-pressed="false">Sound</button>
+        <button type="button" data-filter="journal" aria-pressed="false">Journal</button>
+      </div>
+    </div>
+    <div class="masonry">
+      <figure data-kind="notes"><div class="box paper" style="aspect-ratio: 3 / 4; transform: rotate(-1.5deg)"></div><figcaption class="cap">NOTE</figcaption></figure>
+      <figure data-kind="video"><div class="box" style="aspect-ratio: 16 / 9; background: #8fb9bf"><svg class="playmark" aria-hidden="true" width="56" height="56" viewBox="0 0 56 56"><circle cx="28" cy="28" r="27" fill="none" stroke="#f4f1ea" stroke-width="1.5"/><path d="M23 19 L37 28 L23 37 Z" fill="#f4f1ea"/></svg></div><figcaption class="cap">VIDEO · Ensemble score</figcaption></figure>
+      <article data-kind="journal" class="jcard"><span class="cap">JOURNAL</span><h3>Writing from the practice</h3></article>
+      <figure data-kind="notes"><div class="box paper" style="aspect-ratio: 1 / 1; transform: rotate(1deg)"></div><figcaption class="cap">SCORE</figcaption></figure>
+      <figure data-kind="video"><div class="box" style="aspect-ratio: 9 / 14; background: #6f9fb0"><svg class="playmark" aria-hidden="true" width="56" height="56" viewBox="0 0 56 56"><circle cx="28" cy="28" r="27" fill="none" stroke="#f4f1ea" stroke-width="1.5"/><path d="M23 19 L37 28 L23 37 Z" fill="#f4f1ea"/></svg></div><figcaption class="cap">VIDEO</figcaption></figure>
+      <blockquote data-kind="journal" class="qcard"><p>What is the difference between waiting and listening?</p><span class="cap">QUESTION</span></blockquote>
+      <article data-kind="sound" class="scard"><span class="cap">SOUND</span><svg role="img" aria-label="Sound waveform" width="100%" height="56" viewBox="0 0 300 56" preserveAspectRatio="none"><path d="M0 28 Q 15 8 30 28 T 60 28 T 90 28 Q 105 2 120 28 T 150 28 Q 165 14 180 28 T 210 28 Q 225 4 240 28 T 270 28 T 300 28" fill="none" stroke="#e58a78" stroke-width="1.5"/></svg><h3>Soundscapes &amp; hydrophone</h3></article>
+      <figure data-kind="notes"><div class="box" style="aspect-ratio: 4 / 3; background: #b7d8da"></div><figcaption class="cap">PHOTO</figcaption></figure>
+      <figure data-kind="notes"><div class="box paper" style="aspect-ratio: 3 / 4; transform: rotate(-.8deg)"></div><figcaption class="cap">NOTE</figcaption></figure>
+    </div>
   </div>
 </section>
 </main>
@@ -264,5 +303,14 @@
   </div>
 </footer>
 
+<script>
+  document.querySelectorAll('.filters button').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var f = btn.dataset.filter;
+      document.querySelectorAll('.filters button').forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+      document.querySelectorAll('.masonry > [data-kind]').forEach(function (el) { el.hidden = !(f === 'all' || el.dataset.kind === f); });
+    });
+  });
+</script>
 </body>
 </html>
