@@ -135,6 +135,17 @@
   .pricing .note { margin: 0; max-width: 640px; font-size: 15px; line-height: 1.8; }
   .pricing .big { padding: 22px 56px; background: var(--light); color: var(--ink); font-size: 15px; letter-spacing: .16em; }
   .pricing .big:hover { background: #fff; }
+  .prereg { width: 100%; max-width: 560px; display: flex; flex-direction: column; gap: 16px; margin: 0; }
+  .prereg label { font-size: 16px; line-height: 1.8; }
+  .prereg label em { font-family: 'Cormorant Garamond', serif; font-size: 19px; }
+  .prereg .row { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .prereg input { flex: 1 1 220px; min-width: 0; min-height: 52px; padding: 12px 18px; border: 1px solid rgba(255,246,248,.7); border-radius: 999px; background: rgba(255,246,248,.08); color: var(--light); font: 300 16px 'Inter Tight', sans-serif; }
+  .prereg input::placeholder { color: rgba(255,246,248,.6); }
+  .prereg input:focus { outline: 2px solid var(--light); outline-offset: 2px; }
+  .prereg button { min-height: 52px; padding: 12px 30px; border: 1px solid var(--light); border-radius: 999px; background: var(--light); color: var(--ink); font: 400 12px 'Inter Tight', sans-serif; letter-spacing: .14em; text-transform: uppercase; cursor: pointer; transition: background-color .3s; }
+  .prereg button:hover, .prereg button:focus-visible { background: #fff; }
+  .prereg button:disabled { opacity: .6; cursor: default; }
+  .pricing .thanks { font-size: 24px; }
 
   /* faq */
   .faq { max-width: 820px; margin: 0 auto; padding: 144px 24px 160px; }
@@ -398,7 +409,15 @@
       <div class="tier"><p class="label" style="margin:0">Tier III</p><p class="price">$700</p><p class="small">USD · 5 places left</p></div>
     </div>
     <p class="note">Flights and the airport shuttle are not included. We'll help you arrange a shuttle to and from Los Cabos airport.</p>
-    <a class="pill big" href="#join">Reserve your place →</a>
+    <form id="prereg" class="prereg" action="https://docs.google.com/forms/d/e/1FAIpQLSf2WUZeuk9kmi06vM2APrdLRm_qcRhYSkZTEUDld72aDD8SIg/formResponse" method="post" data-thanks="prereg-thanks" data-oops="prereg-oops">
+      <label for="prereg-email">Registration isn't open just yet. Leave your email to pre-register, and we'll reach out as soon as it opens, <em>by December 25.</em></label>
+      <div class="row">
+        <input id="prereg-email" name="entry.519187846" type="email" required autocomplete="email" placeholder="your@email.com">
+        <button type="submit">Pre-register</button>
+      </div>
+    </form>
+    <p id="prereg-thanks" class="thanks" hidden>thank you, you're on the list. we'll write by December 25.</p>
+    <p id="prereg-oops" hidden>Something went quiet on the way. Please try once more.</p>
   </div>
 </section>
 
@@ -434,7 +453,7 @@
 <section id="join" class="closing">
   <div class="inner">
     <p class="lines">Come to rest.<br>Come to play.<br>Leave with your creativity replenished.</p>
-    <form id="invite" action="https://docs.google.com/forms/d/e/1FAIpQLSf2WUZeuk9kmi06vM2APrdLRm_qcRhYSkZTEUDld72aDD8SIg/formResponse" method="post">
+    <form id="invite" data-thanks="thanks" data-oops="oops" action="https://docs.google.com/forms/d/e/1FAIpQLSf2WUZeuk9kmi06vM2APrdLRm_qcRhYSkZTEUDld72aDD8SIg/formResponse" method="post">
       <label for="email">Leave your email to be the first to receive the invitation. <em>We promise, no spam.</em></label>
       <div class="row">
         <input id="email" name="entry.519187846" type="email" required autocomplete="email" placeholder="your@email.com">
@@ -477,14 +496,15 @@
         }
       });
     });
-    var form = document.getElementById('invite');
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var btn = form.querySelector('button');
-      btn.disabled = true;
-      fetch(form.action, { method: 'POST', mode: 'no-cors', body: new FormData(form) })
-        .then(function () { form.hidden = true; document.getElementById('thanks').hidden = false; })
-        .catch(function () { btn.disabled = false; document.getElementById('oops').hidden = false; });
+    document.querySelectorAll('form[data-thanks]').forEach(function (form) {
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var btn = form.querySelector('button');
+        btn.disabled = true;
+        fetch(form.action, { method: 'POST', mode: 'no-cors', body: new FormData(form) })
+          .then(function () { form.hidden = true; document.getElementById(form.dataset.thanks).hidden = false; })
+          .catch(function () { btn.disabled = false; document.getElementById(form.dataset.oops).hidden = false; });
+      });
     });
   })();
 </script>
