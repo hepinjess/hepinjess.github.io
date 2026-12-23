@@ -8,547 +8,591 @@
 <meta property="og:title" content="Oasis · Water Arts Residency · Tidal Body">
 <meta property="og:description" content="Four days of dance on land and water at El Refugio, Baja California Sur · June 8–11, 2027">
 <meta property="og:image" content="https://tidalbody.com/media/oasis.jpg">
-<link rel="preload" as="image" href="../media/oasis.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Inter+Tight:wght@300;400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Jost:wght@300;400;500;600&family=Homemade+Apple&display=swap" rel="stylesheet">
 <style>
-  :root { --ground: #ece3df; --cream: #f6f0ec; --ink: #5b3443; --soft: #7a5563; --deep: #3f2a32; --light: #fff6f8; --line: rgba(91,52,67,.25); }
-  * { box-sizing: border-box; }
-  [hidden] { display: none !important; }
-  html { scroll-behavior: smooth; }
-  body { margin: 0; background: var(--ground) url(../media/grain.webp); color: var(--ink); font-family: 'Inter Tight', sans-serif; font-weight: 300; }
-  a { color: inherit; text-decoration: none; }
-  img { display: block; max-width: 100%; }
-  .serif { font-family: 'Cormorant Garamond', serif; }
-  .label { margin: 0 0 14px; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
-  .h2 { margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(38px, 5vw, 52px); line-height: 1.1; }
-  .hint { margin: 14px 0 0; font-size: 13px; letter-spacing: .06em; color: var(--soft); }
-  .center { text-align: center; }
-  .wrap { max-width: 1200px; margin: 0 auto; padding-left: 32px; padding-right: 32px; }
-  .pill { display: inline-block; padding: 15px 34px; border-radius: 999px; font-size: 12px; font-weight: 400; letter-spacing: .14em; text-transform: uppercase; transition: background-color .3s, color .3s; }
-  .break { width: 100%; height: clamp(280px, 40vw, 480px); object-fit: cover; }
-  .break-video { display: block; height: clamp(300px, 44vw, 640px); background: #1b2128; }
-
-  /* cover */
-  .cover { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; color: var(--light); text-shadow: 0 1px 14px rgba(60,30,42,.35);
-    background-color: #8f7f84; background-image: linear-gradient(180deg, rgba(70,40,52,.34) 0%, rgba(70,40,52,.10) 45%, rgba(70,40,52,.5) 100%), url(../media/oasis.webp); background-size: cover; background-position: center 30%; }
-  .cover nav { width: 100%; max-width: 1200px; margin: 0 auto; padding: 28px 32px 0; }
-  .cover .bar { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; padding-bottom: 14px; border-bottom: 1px solid rgba(255,246,248,.5); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
-  .cover .bar a { padding: 12px 0; } .cover .links { display: flex; gap: 28px; flex-wrap: wrap; }
-  .cover .title { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; text-align: center; padding: 80px 24px; }
-  .cover h1 { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 14px; font-weight: 300; }
-  .cover h1 .name { font-family: 'Cormorant Garamond', serif; font-size: clamp(72px, 13vw, 190px); line-height: .9; letter-spacing: .1em; text-transform: uppercase; }
-  .cover h1 .sub { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(28px, 4vw, 46px); line-height: 1.2; }
-  .cover .meta { margin: 0; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
-  .cover .pill { margin-top: 22px; border: 1px solid var(--light); text-shadow: none; }
-  .cover .pill:hover { background: var(--light); color: var(--ink); }
-
-  /* invitation */
-  .invite { max-width: 720px; margin: 0 auto; padding: 152px 24px 144px; text-align: center; }
-  .invite .lead { margin: 0 0 36px; font-family: 'Cormorant Garamond', serif; font-size: clamp(24px, 3vw, 30px); line-height: 1.5; }
-  .invite .soft { margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(25px, 3vw, 32px); line-height: 1.45; }
-
-  /* quote */
-  .quote { background: var(--cream); border-bottom: 1px solid var(--line); padding: 120px 24px 128px; }
-  .quote figure { max-width: 640px; margin: 0 auto; text-align: center; }
-  .quote .mark { display: block; font-family: 'Cormorant Garamond', serif; font-size: 96px; line-height: .6; height: 44px; color: rgba(91,52,67,.35); }
-  .quote blockquote { margin: 0; }
-  .quote .q1 { margin: 0 0 22px; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(24px, 3vw, 30px); line-height: 1.45; }
-  .quote .q2 { margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 20px; line-height: 1.6; color: var(--soft); }
-  .quote figcaption { margin-top: 36px; display: flex; align-items: center; justify-content: center; gap: 14px; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
-  .quote figcaption::before, .quote figcaption::after { content: ""; width: 32px; height: 1px; background: rgba(91,52,67,.5); }
-
-  /* practices */
-  .practices { padding-top: 128px; padding-bottom: 144px; }
-  .practices header { margin-bottom: 64px; }
-  .practices .lede { max-width: 600px; margin: 22px auto 0; font-family: 'Cormorant Garamond', serif; font-size: 22px; line-height: 1.55; }
-  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 32px; }
-  .pcard { position: relative; aspect-ratio: 3 / 4; overflow: hidden; color: var(--light); }
-  .pcard > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
-  .pcard:hover > img { transform: scale(1.04); }
-  .pcard .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(50,28,38,0) 35%, rgba(50,28,38,.8) 100%); }
-  .pcard .front { position: absolute; left: 0; right: 0; bottom: 0; padding: 32px; display: flex; flex-direction: column; gap: 12px; text-shadow: 0 1px 12px rgba(40,20,30,.4); }
-  .pcard .num { font-size: 12px; letter-spacing: .14em; }
-  .pcard h3 { margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 36px; line-height: 1.1; }
-  .pcard ul { list-style: none; margin: 8px 0 0; padding: 0; }
-  .pcard li { padding: 10px 0; border-top: 1px solid rgba(255,246,248,.45); font-size: 14px; letter-spacing: .12em; text-transform: uppercase; }
-  .pcard .toggle { position: absolute; top: 20px; right: 20px; z-index: 3; display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 8px 0 18px; border: 1px solid rgba(255,246,248,.85); border-radius: 999px; background: rgba(50,28,38,.35); color: var(--light); font: 400 11px 'Inter Tight', sans-serif; letter-spacing: .14em; text-transform: uppercase; cursor: pointer; transition: background-color .3s; }
-  .pcard .toggle:hover, .pcard .toggle:focus-visible { background: rgba(50,28,38,.7); }
-  .pcard .toggle .ic { width: 30px; height: 30px; border-radius: 50%; background: var(--light); color: var(--ink); display: flex; align-items: center; justify-content: center; font-size: 18px; line-height: 1; }
-  .pcard .back { position: absolute; inset: 0; z-index: 2; background: #3f2a32; padding: 72px 28px 24px; display: flex; flex-direction: column; gap: 12px; overflow-y: auto; }
-  .pcard .verse { margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; line-height: 1.45; }
-  @media (max-width: 640px) { .pcard .back { padding: 64px 22px 20px; gap: 8px; } .pcard .verse { font-size: 18px; } }
-  .pcard .tags { margin: auto 0 0; padding-top: 12px; border-top: 1px solid rgba(255,246,248,.35); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; }
-  .pcard.open .front, .pcard.open .shade { visibility: hidden; }
-  .pcard .intro { margin: 0 0 6px; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; line-height: 1.45; }
-  .pcard .item { display: flex; flex-direction: column; gap: 4px; padding: 14px 0; border-top: 1px solid rgba(255,246,248,.35); }
-  .pcard .item:last-child { border-bottom: 1px solid rgba(255,246,248,.35); }
-  .pcard .item b { font-size: 13px; font-weight: 400; letter-spacing: .12em; text-transform: uppercase; }
-  .pcard .item span { font-size: 15px; line-height: 1.6; }
-
-
-  /* place */
-  .place { background: rgba(91,52,67,.06); padding: 128px 0; }
-  .split { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 72px; align-items: center; }
-  .stack { display: grid; gap: 16px; }
-  .stack img, .split > img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-  .text { display: flex; flex-direction: column; gap: 22px; }
-  .text .label { margin: 0; }
-  .text p { margin: 0; font-size: 17px; line-height: 1.8; }
-  .text .soft { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 25px; line-height: 1.5; }
-  .split + .split { margin-top: 96px; padding-top: 96px; border-top: 1px solid var(--line); }
-  .text hr { width: 100%; height: 1px; border: 0; margin: 18px 0; background: var(--line); }
-
-  /* team */
-  .team { padding-top: 120px; padding-bottom: 168px; }
-  .team header { margin-bottom: 60px; }
-  .people { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 56px 40px; align-items: start; }
-  .person img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; margin-bottom: 24px; }
-  .person h3 { margin: 0 0 4px; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 34px; }
-  .person .role { margin: 0 0 14px; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--soft); }
-  .person > p { margin: 0 0 20px; font-size: 16px; line-height: 1.75; }
-  .person details { border-top: 1px solid rgba(91,52,67,.4); border-bottom: 1px solid rgba(91,52,67,.4); padding: 14px 0; }
-  .person summary { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; min-height: 24px; cursor: pointer; }
-  .person details p { margin: 14px 0 0; font-size: 15px; line-height: 1.75; }
-  @media (min-width: 960px) { .people .person:nth-child(2) { padding-top: 64px; } .people .person:nth-child(3) { padding-top: 128px; } }
-
-  /* stay */
-  .stay { background: var(--cream); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 144px 0; }
-  .stay > .wrap > header { margin-bottom: 72px; }
-  .stay .sub { margin: 18px 0 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 25px; }
-  .h3 { margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 38px; line-height: 1.15; }
-  .rooms { list-style: none; margin: 0; padding: 0; }
-  .rooms li { padding: 16px 0; border-top: 1px solid var(--line); font-family: 'Cormorant Garamond', serif; font-size: 26px; }
-  .rooms li:last-child { border-bottom: 1px solid var(--line); }
-  .sleep { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 64px; align-items: end; }
-  .sleep .text { gap: 18px; }
-  .facts li { display: flex; justify-content: space-between; gap: 16px; font-size: 22px; }
-  .private { margin: 40px 0 0; padding: 20px 24px; border-left: 2px solid var(--ink); background: rgba(91,52,67,.05); font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 21px; line-height: 1.5; }
-  @media (max-width: 640px) { .facts li { font-size: 19px; } .private { font-size: 18px; padding: 14px 16px; } }
-  .stay hr { height: 1px; border: 0; margin: 96px 0; background: rgba(91,52,67,.22); }
-  .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-  .pair img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
-
-  /* pricing */
-  .pricing { background: var(--ink); color: var(--light); padding: 144px 32px; }
-  .pricing .inner { max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 48px; text-align: center; }
-  .pricing .intro { max-width: 680px; display: flex; flex-direction: column; gap: 18px; }
-  .pricing .intro p { margin: 0; font-size: 17px; line-height: 1.8; }
-  .tiers { width: 100%; max-width: 820px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
-  .tier.early { position: relative; background: var(--light); color: var(--ink); border-color: var(--light); }
-  .tier .badge { position: absolute; top: -14px; left: 50%; transform: translateX(-50%); padding: 6px 16px; border-radius: 999px; background: #3f2a32; color: var(--light); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; }
-  .tier strong { font-weight: 600; }
-  .tier .price { font-size: 72px !important; }
-  .nudge { margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 22px; line-height: 1.5; }
-  .tier { display: flex; flex-direction: column; gap: 12px; padding: 48px 28px 40px; border: 1px solid rgba(255,246,248,.5); }
-  .tier p { margin: 0; }
-  .tier .price { font-family: 'Cormorant Garamond', serif; font-size: 60px; line-height: 1; }
-  .tier .small { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
-  .pricing .note { margin: 0; max-width: 640px; font-size: 15px; line-height: 1.8; }
-  .pricing .big { padding: 22px 56px; background: var(--light); color: var(--ink); font-size: 15px; letter-spacing: .16em; }
-  .pricing .big:hover { background: #fff; }
-  .prereg { width: 100%; max-width: 560px; display: flex; flex-direction: column; gap: 16px; margin: 0; }
-  .prereg label { font-size: 16px; line-height: 1.8; }
-  .prereg label em { font-family: 'Cormorant Garamond', serif; font-size: 19px; }
-  .prereg .row { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
-  .prereg input { flex: 1 1 220px; min-width: 0; min-height: 52px; padding: 12px 18px; border: 1px solid rgba(255,246,248,.7); border-radius: 999px; background: rgba(255,246,248,.08); color: var(--light); font: 300 16px 'Inter Tight', sans-serif; }
-  .prereg input::placeholder { color: rgba(255,246,248,.6); }
-  .prereg input:focus { outline: 2px solid var(--light); outline-offset: 2px; }
-  .prereg button { min-height: 52px; padding: 12px 30px; border: 1px solid var(--light); border-radius: 999px; background: var(--light); color: var(--ink); font: 400 12px 'Inter Tight', sans-serif; letter-spacing: .14em; text-transform: uppercase; cursor: pointer; transition: background-color .3s; }
-  .prereg button:hover, .prereg button:focus-visible { background: #fff; }
-  .prereg button:disabled { opacity: .6; cursor: default; }
-  .pricing .thanks { font-size: 24px; }
-
-  /* faq */
-  .faq { max-width: 820px; margin: 0 auto; padding: 144px 24px 160px; }
-  .faq header { margin-bottom: 48px; }
-  .faq details { border-top: 1px solid var(--line); }
-  .faq details:last-child { border-bottom: 1px solid var(--line); }
-  .faq summary { display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 44px; padding: 24px 0; cursor: pointer; list-style: none; }
-  .faq summary::-webkit-details-marker { display: none; }
-  .faq summary span:first-child { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 27px; line-height: 1.3; }
-  .faq .ic { flex: 0 0 auto; width: 36px; height: 36px; border: 1px solid rgba(91,52,67,.55); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 20px; line-height: 1; transition: transform .3s; }
-  .faq details[open] .ic { transform: rotate(45deg); }
-  .faq details p { margin: 0; padding: 0 60px 28px 0; font-size: 16px; line-height: 1.8; }
-
-  /* gallery */
-  .gallery { background: var(--deep); color: var(--light); padding-top: 112px; }
-  .gallery .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; margin-top: 40px; }
-  .gallery .g6 { object-position: center 26%; }
-  @media (max-width: 640px) { .gallery .grid { gap: 3px; } .gallery img { aspect-ratio: 1 / 1; } .gallery .g6 { object-position: center 14%; } }
-  .gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-
-  /* closing */
-  .closing { background: var(--cream); border-bottom: 1px solid var(--line); padding: 128px 32px; }
-  .closing .inner { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 44px; text-align: center; }
-  .closing .lines { margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(28px, 3.6vw, 38px); line-height: 1.45; }
-  .closing form { width: 100%; max-width: 520px; display: flex; flex-direction: column; gap: 16px; margin: 0; }
-  .closing label { font-size: 15px; line-height: 1.7; }
-  .closing label em { font-family: 'Cormorant Garamond', serif; font-size: 18px; }
-  .closing .row { display: flex; flex-wrap: wrap; gap: 10px; }
-  .closing input { flex: 1 1 220px; min-width: 0; min-height: 48px; padding: 12px 16px; border: 1px solid rgba(91,52,67,.55); border-radius: 999px; background: rgba(255,255,255,.35); color: var(--ink); font: 300 16px 'Inter Tight', sans-serif; }
-  .closing input:focus { outline: 2px solid var(--ink); outline-offset: 2px; }
-  .closing button { min-height: 48px; padding: 12px 26px; border: 1px solid var(--ink); border-radius: 999px; background: transparent; color: var(--ink); font: 400 12px 'Inter Tight', sans-serif; letter-spacing: .14em; text-transform: uppercase; cursor: pointer; transition: background-color .3s, color .3s; }
-  .closing button:hover, .closing button:focus-visible { background: var(--ink); color: var(--light); }
-  .closing button:disabled { opacity: .6; cursor: default; }
-  .thanks { margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 22px; }
-
-  /* footer */
-  footer { max-width: 1200px; margin: 0 auto; padding: 72px 32px 48px; display: flex; justify-content: space-between; align-items: center; gap: 32px; flex-wrap: wrap; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
-  footer .brand { display: flex; flex-direction: column; gap: 10px; }
-  footer .brand span:first-child { font-family: 'Cormorant Garamond', serif; font-size: 30px; letter-spacing: .1em; }
-  footer .pill { background: var(--ink); color: var(--light); }
-  footer .pill:hover { background: var(--deep); }
-  footer .links { display: flex; gap: 28px; flex-wrap: wrap; }
-
-  @media (max-width: 640px) {
-    .faq details p { padding-right: 0; }
-    .wrap { padding-left: 22px; padding-right: 22px; }
-    .split { gap: 36px; }
-    .split + .split { margin-top: 64px; padding-top: 64px; }
-  }
-  /* early bird bar */
-  .ebar { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 50; display: flex; align-items: center; gap: 20px; padding: 10px 10px 10px 26px; border-radius: 999px; background: rgba(63,42,50,.95); color: var(--light); box-shadow: 0 12px 36px rgba(40,20,30,.28); white-space: nowrap; transition: opacity .35s, transform .35s; }
-  .ebar[hidden] { display: none; }
-  .ebar.away { opacity: 0; transform: translate(-50%, 16px); pointer-events: none; }
-  .ebar .eb-l { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; opacity: .8; }
-  .ebar .eb-p { font-family: 'Cormorant Garamond', serif; font-size: 22px; line-height: 1; }
-  .ebar .eb-d { font-size: 13px; letter-spacing: .04em; }
-  .ebar strong { font-weight: 600; }
-  .ebar .eb-a { padding: 12px 22px; border-radius: 999px; background: var(--light); color: var(--ink); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; }
-  .ebar .eb-x { width: 36px; height: 36px; border: 0; background: none; color: var(--light); font-size: 18px; opacity: .7; cursor: pointer; }
-  @media (max-width: 640px) { .ebar { left: 12px; right: 12px; bottom: 12px; transform: none; justify-content: space-between; gap: 10px; padding: 8px 8px 8px 18px; } .ebar.away { transform: translateY(16px); } .ebar .eb-l { display: none; } .ebar .eb-p { font-size: 19px; } .ebar .eb-d { font-size: 11px; white-space: normal; } .ebar .eb-a { padding: 11px 14px; font-size: 10px; } .ebar .eb-x { width: 30px; height: 30px; } }
+html{scroll-behavior:smooth}
+body{margin:0;background:#efe5d8 url(../media/grain.webp);overflow-x:hidden}
+a{color:#4a2c27;text-decoration:none}a:hover{color:#3a221d}
+[hidden]{display:none!important}
+.D{width:1440px}.M{width:390px;margin:0 auto}
+.M{display:none}
+@media (max-width:1023px){.D{display:none}.M{display:block}}
+.D a{color:#4a2c27;text-decoration:none}
+.D a:hover{color:#3a221d}
+.D .cover{background-image:linear-gradient(180deg,rgba(62,34,38,.34) 0%,rgba(62,34,38,.10) 45%,rgba(62,34,38,.5) 100%),url(../media/oasis/v2/d4e5c9396c.webp);background-size:cover;background-position:center 30%}
+.D .grain{background-image:url(../media/grain.webp)}
+.D .pcard img{transition:transform .6s ease}
+.D .pcard:hover img{transform:scale(1.04)}
+.D .pcard>img{filter:contrast(.94) saturate(.74) sepia(.16) brightness(1.06)}
+.D .pcard::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;box-shadow:inset 0 0 100px rgba(30,18,14,.32)}
+.D .pcard::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");opacity:.28;mix-blend-mode:overlay}
+.D .film{position:relative;overflow:hidden}
+.D .film img{filter:contrast(1.08) saturate(.82) sepia(.14) brightness(1.03)}
+.D .film::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;box-shadow:inset 0 0 140px rgba(30,18,14,.38)}
+.D .film::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");opacity:.28;mix-blend-mode:overlay}
+.D .pbtn{transition:background-color .3s ease}
+.D .pbtn:hover,.D .pbtn:focus-visible{background:rgba(40,22,26,.7)}
+.D h1,.D h2,.D h3{-webkit-mask-image:url('data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27200%27%20height%3D%27200%27%3E%3Cfilter%20id%3D%27g%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%271.1%27%20numOctaves%3D%272%27%20seed%3D%277%27%20stitchTiles%3D%27stitch%27/%3E%3CfeColorMatrix%20values%3D%270%200%200%200%200%20%200%200%200%200%200%20%200%200%200%200%200%20%200%200%200%20-1.5%201.72%27/%3E%3C/filter%3E%3Crect%20width%3D%27100%25%27%20height%3D%27100%25%27%20filter%3D%27url%28%23g%29%27/%3E%3C/svg%3E');mask-image:url('data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27200%27%20height%3D%27200%27%3E%3Cfilter%20id%3D%27g%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%271.1%27%20numOctaves%3D%272%27%20seed%3D%277%27%20stitchTiles%3D%27stitch%27/%3E%3CfeColorMatrix%20values%3D%270%200%200%200%200%20%200%200%200%200%200%20%200%200%200%200%200%20%200%200%200%20-1.5%201.72%27/%3E%3C/filter%3E%3Crect%20width%3D%27100%25%27%20height%3D%27100%25%27%20filter%3D%27url%28%23g%29%27/%3E%3C/svg%3E');-webkit-mask-size:200px 200px;mask-size:200px 200px}
+.D .faq summary::-webkit-details-marker{display:none}
+.D .faq-icon{transition:transform .3s ease}
+.D .faq[open] .faq-icon{transform:rotate(45deg)}
+.D .faq summary:hover span:first-child{color:#3a221d}
+.M a{color:#4a2c27;text-decoration:none}
+.M .grain{background-image:url(../media/grain.webp)}
+.M .cover{background-image:linear-gradient(180deg,rgba(62,34,38,.34) 0%,rgba(62,34,38,.08) 45%,rgba(62,34,38,.55) 100%),url(../media/oasis/v2/d4e5c9396c.webp);background-size:cover;background-position:center 30%}
+.M .film{position:relative;overflow:hidden}
+.M .film img{filter:contrast(1.08) saturate(.82) sepia(.14) brightness(1.03)}
+.M .film::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;box-shadow:inset 0 0 80px rgba(30,18,14,.38)}
+.M .film::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");opacity:.28;mix-blend-mode:overlay}
+.M .swipe article>img{filter:contrast(.94) saturate(.74) sepia(.16) brightness(1.06)}
+.M .swipe article::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;box-shadow:inset 0 0 70px rgba(30,18,14,.32)}
+.M .swipe article::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");opacity:.28;mix-blend-mode:overlay}
+.M .swipe{scrollbar-width:none}
+.M .swipe::-webkit-scrollbar{display:none}
+.M details.fq summary::-webkit-details-marker,.M details.st summary::-webkit-details-marker{display:none}
+.M details.fq[open] .ic{transform:rotate(45deg)}
+.M .ic{transition:transform .3s}
+.M h1,.M h2,.M h3{-webkit-mask-image:url('data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27200%27%20height%3D%27200%27%3E%3Cfilter%20id%3D%27g%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%271.1%27%20numOctaves%3D%272%27%20seed%3D%277%27%20stitchTiles%3D%27stitch%27/%3E%3CfeColorMatrix%20values%3D%270%200%200%200%200%20%200%200%200%200%200%20%200%200%200%200%200%20%200%200%200%20-1.5%201.72%27/%3E%3C/filter%3E%3Crect%20width%3D%27100%25%27%20height%3D%27100%25%27%20filter%3D%27url%28%23g%29%27/%3E%3C/svg%3E');mask-image:url('data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27200%27%20height%3D%27200%27%3E%3Cfilter%20id%3D%27g%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%271.1%27%20numOctaves%3D%272%27%20seed%3D%277%27%20stitchTiles%3D%27stitch%27/%3E%3CfeColorMatrix%20values%3D%270%200%200%200%200%20%200%200%200%200%200%20%200%200%200%200%200%20%200%200%200%20-1.5%201.72%27/%3E%3C/filter%3E%3Crect%20width%3D%27100%25%27%20height%3D%27100%25%27%20filter%3D%27url%28%23g%29%27/%3E%3C/svg%3E');-webkit-mask-size:200px 200px;mask-size:200px 200px}
+.M .film::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;box-shadow:inset 0 0 140px rgba(30,18,14,.38)}
 </style>
 </head>
 <body>
+<div class="D" id="desk">
 
-<header class="cover">
-  <nav>
-    <div class="bar">
-      <a href="/">← Tidal Body</a>
-      <div class="links">
-        <a href="#practices">Practices</a>
-        <a href="#place">The place</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#faq">FAQ</a>
-      </div>
-    </div>
+<div class="grain" style="position: relative; background-color: #efe5d8; color: #4a2c27; font-family: 'Jost', sans-serif; font-weight: 300">
+<div role="region" aria-label="Early bird reminder" style="position: absolute; top: 770px; left: 50%; transform: translateX(-50%); z-index: 20; display: flex; align-items: center; gap: 22px; padding: 10px 10px 10px 28px; border-radius: 999px; background: rgba(251,247,240,.72); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,.55); color: #3a2226; box-shadow: 0 12px 36px rgba(36,18,22,.16); white-space: nowrap; text-shadow: none">
+  <span style="font-size: 11px; letter-spacing: .16em; text-transform: uppercase; opacity: .8">Early bird</span>
+  <span style="font-family: 'IM Fell English', serif; font-size: 19px; line-height: 1">$680</span>
+  <span style="font-size: 13px; letter-spacing: .04em">until <strong style="font-weight: 600">February 28, 2027</strong></span>
+  <a href="#pricing" style="padding: 12px 22px; border-radius: 999px; background: #6b3a2e; color: #fbf7f0; font-size: 11px; font-weight: 400; letter-spacing: .14em; text-transform: uppercase">Join us</a>
+  <span aria-label="Close" style="width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; font-size: 16px; opacity: .7">×</span>
+</div>
+
+
+<!-- COVER -->
+<section style="height: 840px; background: url(../media/oasis/v2/7aaba6e578.webp) center 30% / cover; color: #3a2226; position: relative">
+  <nav style="position: absolute; left: 64px; right: 64px; top: 24px; display: flex; justify-content: space-between; align-items: center; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; text-shadow: 0 0 14px rgba(243,236,226,.9)">
+    <a href="/" aria-label="Tidal Body home" style="color: #3a2226; padding: 8px 0; display: inline-flex"><svg viewBox="0 0 100 100" width="52" height="52" aria-hidden="true" style="display: block; flex: 0 0 auto" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M52 49 c-3 -3 -8 -1 -8 3 c0 6 8 9 13 5 c7 -5 5 -16 -3 -20 c-10 -5 -22 2 -23 13 c-1 13 11 22 23 20 c10 -2 17 -10 18 -20" stroke-width="5.5"></path><path d="M37 21 c8 -6 20 -8 28 -4" stroke-width="7"></path><path d="M24 37 c-6 12 -4 26 6 36" stroke-width="7"></path><path d="M78 34 c4 6 5 13 3 20" stroke-width="6"></path><path d="M43 86 c6 -3 12 3 18 0" stroke-width="6"></path><circle cx="76" cy="70" r="4.5" fill="currentColor" stroke="none"></circle><circle cx="68" cy="79" r="2" fill="currentColor" stroke="none"></circle><circle cx="30" cy="18" r="3" fill="currentColor" stroke="none"></circle><circle cx="22" cy="25" r="2.6" stroke-width="1.6"></circle></svg></a>
+    <div style="display: flex; gap: 30px"><a href="#practices" style="color: #3a2226; padding: 12px 0">Practices</a><a href="Part2.dc.html" style="color: #3a2226; padding: 12px 0">The place</a><a href="Part3.dc.html" style="color: #3a2226; padding: 12px 0">Pricing</a><a href="Part3.dc.html" style="color: #3a2226; padding: 12px 0">FAQ</a></div>
   </nav>
-  <div class="title">
-    <h1><span class="name">Oasis</span><span class="sub">Water Arts Residency</span></h1>
-    <p class="meta">June 8 – 11, 2027 · El Refugio · Baja California Sur, Mexico</p>
-    <a class="pill" href="#pricing">Reserve your place</a>
+  <div style="position: absolute; left: 0; right: 0; top: 196px; text-align: center">
+    <h1 style="margin: 0; font-family: 'IM Fell English', serif; font-weight: 400; font-size: 128px; line-height: 1; padding: .06em .12em .1em; font-style: italic; letter-spacing: .01em; color: #3a2226">oasis</h1>
+    <p style="display: inline-block; margin: 8px 0 0; padding: 18px 90px; font-family: 'Jost', sans-serif; font-weight: 500; font-size: 21px; line-height: 1.6; letter-spacing: .14em; text-transform: uppercase; color: #1f1214; background: radial-gradient(ellipse 50% 50% at 50% 50%, rgba(243,236,226,.62), rgba(243,236,226,0) 100%); text-shadow: 0 0 10px rgba(243,236,226,.8)">June 8 – 11, 2027<br>El Refugio · Baja California Sur, Mexico</p>
   </div>
-</header>
-
-<main>
-<section class="invite">
-  <p class="lead">Four days. One hidden reservoir. A rustic eco-ranch in Baja California Sur.</p>
-  <p class="soft">Replenish your inner oasis and drop into creative play with us. Through dance on land and in water, we make space for creative reimagining, inspired by nature and her wild rhythms that bring us closer to our own.</p>
 </section>
 
-<img class="break" src="../media/oasis/break-reservoir.webp" alt="The still reservoir beneath granite boulders, a lone palm and a sky of cloud" loading="lazy" style="object-position: center 68%">
+<!-- INVITATION -->
+<section style="background: #6b3a2e url(../media/grain.webp); background-blend-mode: multiply; color: #ece4d8; padding: 110px 24px 130px; text-align: center">
+  <div style="margin: 0 auto 56px; width: 280px; height: 360px; border: 1px solid rgba(230,211,189,.55); padding: 14px"><div style="position: relative; width: 100%; height: 100%; overflow: hidden"><img src="../media/oasis/v2/d4e5c9396c.webp" alt="Two dancers curled together, floating in clear water" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transform: scale(1.15); transform-origin: center 30%"></div></div>
+  <p style="margin: 0 0 12px; font-family: 'IM Fell English', serif; font-style: italic; font-size: 20px; color: #e3b896">an invitation</p>
+  <h2 style="margin: 0 0 40px; font-family: 'IM Fell English', serif; font-weight: 400; font-size: 44px; line-height: 1.1; letter-spacing: .08em; text-transform: uppercase; color: #e6d3bd">Water Arts Residency</h2>
+  <p style="margin: 0 auto 20px; max-width: 560px; font-family: 'IM Fell English', serif; font-size: 22px; line-height: 1.55; color: #ece4d8">Four days. One hidden reservoir. A rustic eco-ranch in Baja California Sur.</p>
+  <p style="margin: 0 auto; max-width: 560px; font-size: 16px; line-height: 1.8; color: #ece4d8; opacity: .85">Replenish your inner oasis and drop into creative play with us. Through dance on land and in water, we make space for creative reimagining, inspired by nature and her wild rhythms that bring us closer to our own.</p>
+</section>
 
-<section class="quote">
-  <figure>
-    <span class="mark" aria-hidden="true">“</span>
-    <blockquote>
-      <p class="q1">As life deepens, art experience expands, and as art experience expands, life deepens.</p>
-      <p class="q2">I gained a new perspective of the power of dance; it’s not just about performing onstage, and it can still be art.</p>
-    </blockquote>
-    <figcaption>Anna Halprin</figcaption>
+<!-- PICTURE BREAK -->
+<div class="film"><img src="../media/oasis/v2/67b4bcabe1.webp" alt="Water spilling between boulders, seen from the surface" style="display: block; width: 100%; height: 600px; object-fit: cover; object-position: center 60%"></div>
+
+<!-- PRACTICES -->
+<section id="practices" style="max-width: 1200px; margin: 0 auto; padding: 128px 32px 144px">
+  <div style="text-align: center; margin-bottom: 64px">
+    <p style="margin: 0 0 14px; font-family: 'IM Fell English', serif; font-style: italic; font-size: 20px; letter-spacing: 0; color: #6b3a2e">merging rivers</p>
+    <h2 style="margin: 0 0 22px; font-family: 'IM Fell English', serif; font-weight: 300; font-size: 46px; line-height: 1.1">Our Creative Practices</h2>
+    <p style="max-width: 600px; margin: 0 auto 22px; font-family: 'IM Fell English', serif; font-size: 19px; line-height: 1.55">Our days are woven from these practices, with spacious time to rest in between, enjoy shared meals, and create room for the unexpected to emerge. Every practice is offered both as guided classes and as open jams, with gentle guidance to shape our collective space.</p>
+    <p style="margin: 0; font-size: 13px; letter-spacing: .06em; color: #7a5a50">Tap a card to read more</p>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px">
+    <article class="pcard" style="position: relative; aspect-ratio: 3 / 4; overflow: hidden; color: #fbf4ea">
+      <img src="../media/oasis/v2/9e9cca43f4.webp" alt="Two dancers moving among dark boulders at the sea's edge, one curled against a stone" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 72%; display: block">
+      <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(40,22,26,0) 35%, rgba(40,22,26,.8) 100%)"></div>
+      <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 32px; display: flex; flex-direction: column; gap: 12px; text-shadow: 0 1px 12px rgba(36,18,22,.4)">
+        <span style="font-size: 12px; letter-spacing: .14em">01</span>
+        <h3 style="margin: 0; font-family: 'IM Fell English', serif; font-weight: 400; font-size: 32px; line-height: 1.1">Becoming earth body</h3>
+        <ul style="list-style: none; margin: 8px 0 0; padding: 0"><li style="padding: 10px 0; border-top: 1px solid rgba(251,244,234,.45); font-size: 14px; letter-spacing: .12em; text-transform: uppercase">Ecosomatics</li><li style="padding: 10px 0; border-top: 1px solid rgba(251,244,234,.45); font-size: 14px; letter-spacing: .12em; text-transform: uppercase">Land art rituals</li></ul>
+      </div>
+      <button type="button" data-toggle="d0" aria-expanded="false" aria-label="Read more about Becoming earth body" class="pbtn" style="position: absolute; top: 20px; right: 20px; z-index: 3; display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 8px 0 18px; border: 1px solid rgba(251,244,234,.85); border-radius: 999px; background: rgba(40,22,26,.35); color: #fbf4ea; font: 400 11px 'Jost', sans-serif; letter-spacing: .14em; text-transform: uppercase; cursor: pointer">
+        <span>Read more</span>
+        <span style="width: 30px; height: 30px; border-radius: 50%; background: #fbf4ea; color: #4a2c27; display: flex; align-items: center; justify-content: center; font-size: 18px; line-height: 1">+</span>
+      </button>
+      <div data-panel="d0" hidden>
+        <div style="position: absolute; inset: 0; z-index: 2; background: #6b3a2e url(../media/grain.webp); background-blend-mode: multiply; padding: 76px 32px 28px; display: flex; flex-direction: column; gap: 12px; overflow-y: auto"><span style="font-size: 12px; letter-spacing: .14em">01</span><p style="margin: 0; font-family: 'Jost', sans-serif; font-weight: 300; font-size: 17px; line-height: 1.6; letter-spacing: .01em">We rest into nature's deep time,<br>listening to the land<br>and to each other,<br>as one living body.<br>From there we move,<br>sensing the genius of the place,<br>letting rituals and installations<br>arise from what is at hand,<br>in the spirit of Butoh<br>and Body Weather.</p><p style="margin: auto 0 0; padding-top: 12px; border-top: 1px solid rgba(251,244,234,.35); font-size: 15px; letter-spacing: 0; text-transform: none; font-family: 'IM Fell English', serif; font-style: italic">ecosomatics · land art rituals</p></div>
+      </div>
+    </article>
+    <article class="pcard" style="position: relative; aspect-ratio: 3 / 4; overflow: hidden; color: #fbf4ea">
+      <img src="../media/oasis/v2/92127febb4.webp" alt="Underwater, one person gently holds another in clear turquoise water" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; filter: hue-rotate(-10deg) contrast(.94) saturate(.8) sepia(.16) brightness(1.06)"><div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; background: #3fb3a6; mix-blend-mode: soft-light; opacity: .4"></div>
+      <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(40,22,26,0) 35%, rgba(40,22,26,.8) 100%)"></div>
+      <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 32px; display: flex; flex-direction: column; gap: 12px; text-shadow: 0 1px 12px rgba(36,18,22,.4)">
+        <span style="font-size: 12px; letter-spacing: .14em">02</span>
+        <h3 style="margin: 0; font-family: 'IM Fell English', serif; font-weight: 400; font-size: 32px; line-height: 1.1">Aqua-dellic care</h3>
+        <ul style="list-style: none; margin: 8px 0 0; padding: 0"><li style="padding: 10px 0; border-top: 1px solid rgba(251,244,234,.45); font-size: 14px; letter-spacing: .12em; text-transform: uppercase">Aquatic bodywork</li><li style="padding: 10px 0; border-top: 1px solid rgba(251,244,234,.45); font-size: 14px; letter-spacing: .12em; text-transform: uppercase">Water dance</li></ul>
+      </div>
+      <button type="button" data-toggle="d1" aria-expanded="false" aria-label="Read more about Aqua-dellic care" class="pbtn" style="position: absolute; top: 20px; right: 20px; z-index: 3; display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 8px 0 18px; border: 1px solid rgba(251,244,234,.85); border-radius: 999px; background: rgba(40,22,26,.35); color: #fbf4ea; font: 400 11px 'Jost', sans-serif; letter-spacing: .14em; text-transform: uppercase; cursor: pointer">
+        <span>Read more</span>
+        <span style="width: 30px; height: 30px; border-radius: 50%; background: #fbf4ea; color: #4a2c27; display: flex; align-items: center; justify-content: center; font-size: 18px; line-height: 1">+</span>
+      </button>
+      <div data-panel="d1" hidden>
+        <div style="position: absolute; inset: 0; z-index: 2; background: #6b3a2e url(../media/grain.webp); background-blend-mode: multiply; padding: 76px 32px 28px; display: flex; flex-direction: column; gap: 12px; overflow-y: auto"><span style="font-size: 12px; letter-spacing: .14em">02</span><p style="margin: 0; font-family: 'Jost', sans-serif; font-weight: 300; font-size: 17px; line-height: 1.6; letter-spacing: .01em">Melt into the sweet waters<br>of the reservoir,<br>floating, weightless,<br>holding and being held,<br>dwelling in the aqua-delic,<br>quiet and wild,<br>exploring the memory of water,<br>practicing collective care,<br>we move together<br>as one soft membrane.</p><p style="margin: auto 0 0; padding-top: 12px; border-top: 1px solid rgba(251,244,234,.35); font-size: 15px; letter-spacing: 0; text-transform: none; font-family: 'IM Fell English', serif; font-style: italic">aquatic bodywork · water dance</p></div>
+      </div>
+    </article>
+    <article class="pcard" style="position: relative; aspect-ratio: 3 / 4; overflow: hidden; color: #fbf4ea">
+      <img src="../media/oasis/v2/1b603fe76f.webp" alt="Four dancers leaning into one another in contact, among tall wind-swept grasses" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%; display: block">
+      <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(40,22,26,0) 35%, rgba(40,22,26,.8) 100%)"></div>
+      <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 32px; display: flex; flex-direction: column; gap: 12px; text-shadow: 0 1px 12px rgba(36,18,22,.4)">
+        <span style="font-size: 12px; letter-spacing: .14em">03</span>
+        <h3 style="margin: 0; font-family: 'IM Fell English', serif; font-weight: 400; font-size: 32px; line-height: 1.1">Creative ensemble</h3>
+        <ul style="list-style: none; margin: 8px 0 0; padding: 0"><li style="padding: 10px 0; border-top: 1px solid rgba(251,244,234,.45); font-size: 14px; letter-spacing: .12em; text-transform: uppercase">Contact improvisation</li><li style="padding: 10px 0; border-top: 1px solid rgba(251,244,234,.45); font-size: 14px; letter-spacing: .12em; text-transform: uppercase">Shared gifts</li></ul>
+      </div>
+      <button type="button" data-toggle="d2" aria-expanded="false" aria-label="Read more about Creative ensemble" class="pbtn" style="position: absolute; top: 20px; right: 20px; z-index: 3; display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 8px 0 18px; border: 1px solid rgba(251,244,234,.85); border-radius: 999px; background: rgba(40,22,26,.35); color: #fbf4ea; font: 400 11px 'Jost', sans-serif; letter-spacing: .14em; text-transform: uppercase; cursor: pointer">
+        <span>Read more</span>
+        <span style="width: 30px; height: 30px; border-radius: 50%; background: #fbf4ea; color: #4a2c27; display: flex; align-items: center; justify-content: center; font-size: 18px; line-height: 1">+</span>
+      </button>
+      <div data-panel="d2" hidden>
+        <div style="position: absolute; inset: 0; z-index: 2; background: #6b3a2e url(../media/grain.webp); background-blend-mode: multiply; padding: 76px 32px 28px; display: flex; flex-direction: column; gap: 12px; overflow-y: auto"><span style="font-size: 12px; letter-spacing: .14em">03</span><p style="margin: 0; font-family: 'Jost', sans-serif; font-weight: 300; font-size: 17px; line-height: 1.6; letter-spacing: .01em">Beneath a great tree,<br>creative space-making<br>on an open-air dance floor.<br>Here we listen<br>for each other's genius:<br>in contact improvisation jams<br>and Contemplative Dance Practice,<br>with sound, paint and poetry.<br>Simple scores hold the space;<br>the rest emerges between us.</p><p style="margin: auto 0 0; padding-top: 12px; border-top: 1px solid rgba(251,244,234,.35); font-size: 15px; letter-spacing: 0; text-transform: none; font-family: 'IM Fell English', serif; font-style: italic">contact improvisation · shared gifts</p></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section style="background: #e8d5c4 url(../media/grain.webp); background-blend-mode: multiply; border-top: 1px solid rgba(107,58,46,.45); border-bottom: 1px solid rgba(107,58,46,.45); padding: 120px 24px 128px">
+  <figure style="max-width: 620px; margin: 0 auto; text-align: center">
+    <img src="../media/oasis/v2/34fcf671b1.webp" alt="The Peace of Wild Things, a poem by Wendell Berry" style="display: block; width: 100%; height: auto">
   </figure>
 </section>
 
-<section id="practices" class="wrap practices">
-  <header class="center">
-    <p class="label">Merging rivers</p>
-    <h2 class="h2">Our Creative Practices</h2>
-    <p class="lede">Our days are woven from these practices, with spacious time to rest in between, enjoy shared meals, and create room for the unexpected to emerge. Every practice is offered both as guided classes and as open jams, with gentle guidance to shape our collective space.</p>
-    <p class="hint">Tap a card to read more</p>
-  </header>
-  <div class="cards">
-    <article class="pcard">
-      <img src="../media/oasis/practice-earth.webp" alt="Two dancers moving among dark boulders at the sea's edge, one curled against a stone" loading="lazy" style="object-position: center 72%">
-      <div class="shade"></div>
-      <div class="front">
-        <span class="num">01</span>
-        <h3>Becoming earth body</h3>
-        <ul><li>Ecosomatics</li><li>Land art rituals</li></ul>
-      </div>
-      <button class="toggle" type="button" aria-expanded="false" aria-controls="back-1"><span class="lbl">Read more</span><span class="ic" aria-hidden="true">+</span></button>
-      <div class="back" id="back-1" hidden>
-        <span class="num">01</span>
-        <p class="verse">We rest into nature's deep time,<br>listening to the land<br>and to each other,<br>as one living body.<br>From there we move,<br>sensing the genius of the place,<br>letting rituals and installations<br>arise from what is at hand,<br>in the spirit of Butoh<br>and Body Weather.</p>
-        <p class="tags">Ecosomatics · Land art rituals</p>
-      </div>
-    </article>
-    <article class="pcard">
-      <img src="../media/oasis/practice-aqua.webp" alt="Underwater, one person gently holds another in clear turquoise water" loading="lazy">
-      <div class="shade"></div>
-      <div class="front">
-        <span class="num">02</span>
-        <h3>Aqua-dellic care</h3>
-        <ul><li>Aquatic bodywork</li><li>Water dance</li></ul>
-      </div>
-      <button class="toggle" type="button" aria-expanded="false" aria-controls="back-2"><span class="lbl">Read more</span><span class="ic" aria-hidden="true">+</span></button>
-      <div class="back" id="back-2" hidden>
-        <span class="num">02</span>
-        <p class="verse">Melt into the sweet waters<br>of the reservoir,<br>floating, weightless,<br>holding and being held,<br>dwelling in the aqua-delic,<br>quiet and wild,<br>exploring the memory of water,<br>practicing collective care,<br>we move together<br>as one soft membrane.</p>
-        <p class="tags">Aquatic bodywork · Water dance</p>
-      </div>
-    </article>
-    <article class="pcard">
-      <img src="../media/oasis/practice-ensemble.webp" alt="Four dancers leaning into one another in contact, among tall wind-swept grasses" loading="lazy" style="object-position: center 35%">
-      <div class="shade"></div>
-      <div class="front">
-        <span class="num">03</span>
-        <h3>Creative ensemble</h3>
-        <ul><li>Contact improvisation</li><li>Shared gifts</li></ul>
-      </div>
-      <button class="toggle" type="button" aria-expanded="false" aria-controls="back-3"><span class="lbl">Read more</span><span class="ic" aria-hidden="true">+</span></button>
-      <div class="back" id="back-3" hidden>
-        <span class="num">03</span>
-        <p class="verse">Beneath a great tree,<br>creative space-making<br>on an open-air dance floor.<br>Here we listen<br>for each other's genius:<br>in contact improvisation jams<br>and Contemplative Dance Practice,<br>with sound, paint and poetry.<br>Simple scores hold the space;<br>the rest emerges between us.</p>
-        <p class="tags">Contact improvisation · Shared gifts</p>
-      </div>
-    </article>
+
+
+</div>
+
+
+<div class="grain" style="background-color: #efe5d8; color: #4a2c27; font-family: 'Jost', sans-serif; font-weight: 300">
+
+<!-- PICTURE BREAK -->
+<div style="position: relative; overflow: hidden; height: 640px; background: #1b2128"><video src="../media/oasis/break-water-dance.mp4" poster="../media/oasis/break-water-dance-poster.jpg" autoplay="" muted="" loop="" playsinline="" aria-label="Seen from above, dancers float and hold one another in deep dark water" style="display: block; width: 1440px; height: 640px; object-fit: cover; object-position: center; background: #1b2128; transform: scale(1.25); transform-origin: center; filter: grayscale(1) sepia(.38) contrast(.76) brightness(1.2)"></video></div>
+
+<!-- THE PLACE + GUARDIAN -->
+<section id="place" style="background: rgba(184,103,74,.07); padding: 128px 32px">
+  <div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 72px; align-items: center">
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px"><img src="../media/oasis/v2/c727ccd693.webp" alt="A thin waterfall falling between pale granite into a green pool at El Refugio" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center 85%; display: block"><img src="../media/oasis/v2/cdd4bb22e1.webp" alt="A still green pool beneath pale granite slabs, a lone palm and the Sierra beyond" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center 60%; display: block"></div>
+    <div style="display: flex; flex-direction: column; gap: 22px">
+      <p style="margin: 0; font-family: 'IM Fell English', serif; font-style: italic; font-size: 20px; letter-spacing: 0; color: #6b3a2e">the place</p>
+      <h2 style="margin: 0; font-family: 'IM Fell English', serif; font-weight: 300; font-size: 46px; line-height: 1.1">El Refugio</h2>
+      <p style="margin: 0; font-size: 17px; line-height: 1.8">A family-run eco-ranch in San Dionisio Canyon, high in the Sierra de la Laguna, a UNESCO biosphere reserve. Ranchero families have tended this land for generations: an organic garden, shade of mango trees, natural pools along the arroyo, and ancient cave paintings in the canyon nearby.</p>
+    </div>
+  </div>
+  <div style="max-width: 1200px; margin: 96px auto 0; padding-top: 96px; border-top: 1px solid rgba(74,44,39,.2); display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 72px; align-items: center">
+    <div style="display: flex; flex-direction: column; gap: 22px">
+      <p style="margin: 0; font-family: 'IM Fell English', serif; font-style: italic; font-size: 20px; letter-spacing: 0; color: #6b3a2e">a walk with the guardians</p>
+      <p style="margin: 0; font-size: 17px; line-height: 1.8">We'll walk the canyon slowly with the guardians of El Refugio, listening to the history and ecology as it's been passed down through generations. We come as guests and listeners, honoring the land and letting it teach us. In receiving these stories, we become their stewards.</p>
+      <p style="margin: 0; font-family: 'IM Fell English', serif; font-style: italic; font-size: 25px; line-height: 1.45">We inherit the story of the place, and ripple it outwards.</p>
+    </div>
+    <img src="../media/oasis/v2/80b0ed79b4.webp" alt="Two guardians of El Refugio, an elder woman seated in her apron and a smiling man in a wide-brimmed hat, in the shade of the rancho kitchen" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 45%; display: block">
   </div>
 </section>
 
-<video class="break break-video" src="../media/oasis/break-water-dance.mp4" poster="../media/oasis/break-water-dance-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Seen from above, dancers float and hold one another in deep dark water"></video>
-
-<section id="place" class="place">
-  <div class="wrap split">
-    <img src="../media/oasis/place-pool.webp" alt="A thin waterfall falling between pale granite into a green pool at El Refugio" loading="lazy" style="object-position: center 62%">
-    <div class="text">
-      <p class="label">The place</p>
-      <h2 class="h2">El Refugio</h2>
-      <p>A family-run eco-ranch in San Dionisio Canyon, high in the Sierra de la Laguna, a UNESCO biosphere reserve. Ranchero families have tended this land for generations: an organic garden, shade of mango trees, natural pools along the arroyo, and ancient cave paintings in the canyon nearby.</p>
-    </div>
+<!-- TEAM -->
+<section id="team" style="max-width: 1200px; margin: 0 auto; padding: 112px 32px 168px">
+  <div style="text-align: center; margin-bottom: 60px">
+    <p style="margin: 0 0 14px; font-family: 'IM Fell English', serif; font-style: italic; font-size: 20px; letter-spacing: 0; color: #6b3a2e">organizers and facilitators</p>
+    <h2 style="margin: 0; font-family: 'IM Fell English', serif; font-weight: 300; font-size: 46px; line-height: 1.1">Oasis' Team</h2>
   </div>
-  <div class="wrap split">
-    <div class="text">
-      <p class="label">A walk with the guardians</p>
-      <p>We'll walk the canyon slowly with the guardians of El Refugio, listening to the history and ecology as it's been passed down through generations. We come as guests and listeners, honoring the land and letting it teach us. In receiving these stories, we become their stewards.</p>
-      <p class="soft">We inherit the story of the place, and ripple it outwards.</p>
-    </div>
-    <img src="../media/oasis/place-horses.webp" alt="Horses grazing in a sandy arroyo beneath palms and mountains" loading="lazy">
-  </div>
-</section>
-
-<section id="team" class="wrap team">
-  <header class="center">
-    <p class="label">The team</p>
-    <h2 class="h2">Organizers &amp; Facilitators</h2>
-  </header>
-  <div class="people">
-    <div class="person">
-      <img src="../media/oasis/team-julia.webp" alt="Julia floating with eyes closed among the group, the sea behind" loading="lazy">
-      <h3>Julia</h3>
-      <p class="role">Founder, Soul &amp; Sea Somatics</p>
-      <p>A Baja-based deep water dancer, freediving instructor and breathwork facilitator with Colombian roots.</p>
-      <details>
-        <summary>Read Julia's story +</summary>
-        <p>Julia is a Baja-based Deep Water Dancer, certified freediving instructor, and breathwork facilitator with Colombian roots.</p>
-        <p>She guides people into the water with calm clarity and a touch of playfulness, inviting softness, trust in the breath, and ease in movement.</p>
-        <p>Beyond her ocean projects, she also co-leads expeditions to Mongolia to help bring clean drinking water to rural communities. Her life's work is a form of activism, supporting equal rights for humans, the Earth, and the more-than-human world.</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 56px 40px; align-items: start">
+    <div style="padding-top: 0px; display: flex; flex-direction: column">
+      <div style="border: 1px solid rgba(107,58,46,.45); padding: 10px; box-sizing: border-box; margin-bottom: 24px"><div style="overflow: hidden; width: 100%; aspect-ratio: 3 / 4; margin-bottom: 0"><img src="../media/oasis/v2/63e3ca6278.webp" alt="Julia smiling, looking down, in soft black and white" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 85%; transform: scale(1.14); transform-origin: center bottom"></div></div>
+      <h3 style="margin: 0 0 4px; font-family: 'IM Fell English', serif; font-weight: 400; font-size: 30px">Julia</h3>
+      <p style="margin: 0 0 14px; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #7a5a50">Founder, Soul &amp; Sea Somatics</p>
+      <p style="margin: 0 0 20px; font-size: 16px; line-height: 1.75">A Baja-based deep water dancer, freediving instructor and breathwork facilitator with Colombian roots.</p>
+      <details style="border-top: 1px solid rgba(74,44,39,.4); border-bottom: 1px solid rgba(74,44,39,.4); padding: 14px 0">
+        <summary style="font-size: 12px; letter-spacing: .14em; text-transform: uppercase; min-height: 24px; cursor: pointer">Read Julia's story +</summary>
+        <p style="margin: 14px 0 12px; font-size: 15px; line-height: 1.75">Julia is a Baja-based Deep Water Dancer, certified freediving instructor, and breathwork facilitator with Colombian roots.</p><p style="margin: 0 0 12px; font-size: 15px; line-height: 1.75">She guides people into the water with calm clarity and a touch of playfulness, inviting softness, trust in the breath, and ease in movement.</p><p style="margin: 0 0 12px; font-size: 15px; line-height: 1.75">Beyond her ocean projects, she also co-leads expeditions to Mongolia to help bring clean drinking water to rural communities. Her life's work is a form of activism, supporting equal rights for humans, the Earth, and the more-than-human world.</p>
       </details>
     </div>
-    <div class="person">
-      <img src="../media/oasis/team-bethany.webp" alt="Bethany holding another person floating in the water, looking down gently" loading="lazy">
-      <h3>Bethany</h3>
-      <p class="role">Dancer &amp; aquatic bodyworker</p>
-      <p>A Bali-based dancer and freediver, with roots in artistic swimming and a decade of dance and contemporary art in Indonesia.</p>
-      <details>
-        <summary>Read Bethany's story +</summary>
-        <p>Bethany is a trained dancer, freediver, and aquatic bodyworker based in Bali, Indonesia. With roots in artistic swimming and a decade studying dance and contemporary art in Indonesia, she works at the intersection of collective practice and expressive arts.</p>
-        <p>She supports residency and retreat projects, and guides individuals in unwinding and reconnecting through womb-like water immersion, somatic movement, and improvisation, cultivating rituals of collective care and co-creative, generative futures.</p>
+    <div style="padding-top: 64px; display: flex; flex-direction: column">
+      <img src="../media/oasis/v2/80b147fb70.webp" alt="Bethany in the water, looking down gently, in black and white" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; margin-bottom: 24px; border: 1px solid rgba(107,58,46,.45); padding: 10px; box-sizing: border-box">
+      <h3 style="margin: 0 0 4px; font-family: 'IM Fell English', serif; font-weight: 400; font-size: 30px">Bethany</h3>
+      <p style="margin: 0 0 14px; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #7a5a50">Dancer &amp; aquatic bodyworker</p>
+      <p style="margin: 0 0 20px; font-size: 16px; line-height: 1.75">A Bali-based dancer and freediver, with roots in artistic swimming and a decade of dance and contemporary art in Indonesia.</p>
+      <details style="border-top: 1px solid rgba(74,44,39,.4); border-bottom: 1px solid rgba(74,44,39,.4); padding: 14px 0">
+        <summary style="font-size: 12px; letter-spacing: .14em; text-transform: uppercase; min-height: 24px; cursor: pointer">Read Bethany's story +</summary>
+        <p style="margin: 14px 0 12px; font-size: 15px; line-height: 1.75">Bethany is a trained dancer, freediver, and aquatic bodyworker based in Bali, Indonesia. With roots in artistic swimming and a decade studying dance and contemporary art in Indonesia, she works at the intersection of collective practice and expressive arts.</p><p style="margin: 0 0 12px; font-size: 15px; line-height: 1.75">She supports residency and retreat projects, and guides individuals in unwinding and reconnecting through womb-like water immersion, somatic movement, and improvisation, cultivating rituals of collective care and co-creative, generative futures.</p>
       </details>
     </div>
-    <div class="person">
-      <img src="../media/oasis/team-jess.webp" alt="Jess in dark water beneath a large green leaf, looking at the camera" loading="lazy">
-      <h3>Jess Hepin</h3>
-      <p class="role">Freediving instructor &amp; artist</p>
-      <p>A Molchanovs freediving instructor and water, dance and sound artist from Taiwan, based in Bali.</p>
-      <details>
-        <summary>Read Jess's story +</summary>
-        <p>Jess is an experienced freediving instructor and water, dance and sound artist from Taiwan. Her work is rooted in the embodiment of Eastern philosophy and deep ecology.</p>
-        <p>She co-created several programs within the Subtle Waters project, supporting the emergence of creative expression through shared practice, and ripples of change from personal healing toward a world we hope to inhabit.</p>
-        <p>She continues to meet depth with tenderness, gently restoring intimacy between the human body, psyche, and the living sea.</p>
+    <div style="padding-top: 128px; display: flex; flex-direction: column">
+      <img src="../media/oasis/v2/5791c9f731.webp" alt="Jess in the water beneath a large leaf, looking at the camera, in black and white" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; margin-bottom: 24px; border: 1px solid rgba(107,58,46,.45); padding: 10px; box-sizing: border-box">
+      <h3 style="margin: 0 0 4px; font-family: 'IM Fell English', serif; font-weight: 400; font-size: 30px">Jess Hepin</h3>
+      <p style="margin: 0 0 14px; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #7a5a50">Freediving instructor &amp; artist</p>
+      <p style="margin: 0 0 20px; font-size: 16px; line-height: 1.75">A Molchanovs freediving instructor and water, dance and sound artist from Taiwan, based in Bali.</p>
+      <details style="border-top: 1px solid rgba(74,44,39,.4); border-bottom: 1px solid rgba(74,44,39,.4); padding: 14px 0">
+        <summary style="font-size: 12px; letter-spacing: .14em; text-transform: uppercase; min-height: 24px; cursor: pointer">Read Jess's story +</summary>
+        <p style="margin: 14px 0 12px; font-size: 15px; line-height: 1.75">Jess is an experienced freediving instructor and water, dance and sound artist from Taiwan. Her work is rooted in the embodiment of Eastern philosophy and deep ecology.</p><p style="margin: 0 0 12px; font-size: 15px; line-height: 1.75">She co-created several programs within the Subtle Waters project, supporting the emergence of creative expression through shared practice, and ripples of change from personal healing toward a world we hope to inhabit.</p><p style="margin: 0 0 12px; font-size: 15px; line-height: 1.75">She continues to meet depth with tenderness, gently restoring intimacy between the human body, psyche, and the living sea.</p>
       </details>
     </div>
   </div>
 </section>
 
-<section id="stay" class="stay">
-  <div class="wrap">
-    <header class="center">
-      <p class="label">Stay &amp; food</p>
-      <h2 class="h2">Living by the water</h2>
-      <p class="sub">All accommodation is on site. You'll be sleeping by the waters.</p>
-    </header>
-    <div class="sleep">
-      <div class="text">
-        <h3 class="h3">Where you'll sleep</h3>
-        <p class="label">Tipi tents</p>
-        <p>Glamping tipis by the water, each with two beds and shared between two people. Around them, a palapa for shade and gathering, and bathrooms close by.</p>
-      </div>
-      <ul class="rooms facts"><li><span>Glamping tents</span><span>8 · two beds each</span></li><li><span>Palapa</span><span>shade &amp; gathering</span></li><li><span>Bathrooms</span><span>shared</span></li></ul>
+<!-- PICTURE BREAK -->
+<div class="film"><img src="../media/oasis/v2/28fbd23997.webp" alt="A group of women floating together in the green pool beneath pale granite boulders" style="display: block; width: 100%; height: 600px; object-fit: cover; object-position: center 50%; filter: contrast(1.06) saturate(.86) sepia(.14) brightness(.88)"></div>
+
+
+
+
+</div>
+
+
+<div class="grain" style="background-color: #efe5d8; color: #4a2c27; font-family: 'Jost', sans-serif; font-weight: 300">
+
+<!-- STAY & FOOD -->
+<section id="stay" style="background: #f7efe2; border-top: 1px solid rgba(74,44,39,.18); border-bottom: 1px solid rgba(74,44,39,.18); padding: 144px 32px">
+  <div style="max-width: 1200px; margin: 0 auto">
+    <div style="text-align: center; margin-bottom: 72px">
+      <p style="margin: 0 0 14px; font-family: 'IM Fell English', serif; font-style: italic; font-size: 20px; letter-spacing: 0; color: #6b3a2e">stay &amp; food</p>
+      <h2 style="margin: 0 0 18px; font-family: 'IM Fell English', serif; font-weight: 300; font-size: 46px; line-height: 1.1">Lounging by the water</h2>
+      <p style="margin: 0; font-family: 'IM Fell English', serif; font-style: italic; font-size: 22px">All accommodation is on site. You'll be sleeping by the waters.</p>
     </div>
-    <p class="private">Would you prefer a space of your own? A few private options are available at an extra cost, and they are very limited. Please ask us.</p>
-    <hr>
-    <div class="split">
-      <div class="text">
-        <h3 class="h3">Fed by the land</h3>
-        <p>Lunch and dinner are home cooked by a Mexican mama, with food grown nearby. We bring our own supplies too, for community breakfasts full of fruit and vegetables.</p>
+    <div style="max-width: 680px; margin-bottom: 40px">
+      <div style="display: flex; flex-direction: column; gap: 18px">
+        <h3 style="margin: 0; font-family: 'IM Fell English', serif; font-weight: 400; font-size: 33px; line-height: 1.15">Where you'll sleep</h3>
+        <p style="margin: 0; font-family: 'IM Fell English', serif; font-style: italic; font-size: 20px; letter-spacing: 0; color: #6b3a2e">tipi tents</p>
+        <p style="margin: 0; font-size: 17px; line-height: 1.8">Glamping tipis by the water, each with two beds and shared between two people. Around them, a palapa for shade and gathering, and bathrooms close by.</p>
       </div>
-      <div class="pair">
-        <img src="../media/oasis/food-kitchen.webp" alt="Cooking over the fire in the ranch kitchen" loading="lazy">
-        <img src="../media/oasis/food-table.webp" alt="A table set in the shade of the trees" loading="lazy">
+    </div>
+    <div style="display: grid; grid-template-columns: 1fr 1.65fr; gap: 16px; align-items: end">
+      <img src="../media/oasis/v2/47061e56aa.webp" alt="The tent's open doorway, two beds glimpsed through the mesh" style="width: 100%; height: auto; aspect-ratio: 800 / 852; display: block">
+      <img src="../media/oasis/v2/9137f2fe83.webp" alt="Inside a bell tent: two single beds either side of the centre pole" style="width: 100%; height: auto; aspect-ratio: 822 / 532; display: block">
+    </div>
+    <p style="margin: 28px 0 0; padding: 20px 24px; border-left: 2px solid #4a2c27; background: rgba(74,44,39,.05); font-family: 'IM Fell English', serif; font-style: italic; font-size: 18px; line-height: 1.5">Would you prefer a space of your own? A few private options are available at an extra cost, and they are very limited. Please ask us.</p>
+    <hr style="height: 1px; border: 0; margin: 88px 0; background: rgba(74,44,39,.22)">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 64px; align-items: center">
+      <div style="display: flex; flex-direction: column; gap: 20px">
+                <h3 style="margin: 0; font-family: 'IM Fell English', serif; font-weight: 400; font-size: 33px; line-height: 1.15">Fed by the land</h3>
+        <p style="margin: 0; font-size: 17px; line-height: 1.8">Lunch and dinner come from the rancho's kitchen, home cooked by a Mexican mama with food grown nearby, and shared around one long table. Breakfasts we make together, full of fruit and vegetables. Let us know about any dietary needs ahead of time, as the ranch buys ingredients especially for our group.</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+        <img src="../media/oasis/v2/cbdd7edeaa.webp" alt="Cooking over the fire in the ranch kitchen" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
+        <img src="../media/oasis/v2/7091aa9058.webp" alt="Friends laughing around a long table under the mango trees, set with a striped cloth and home-cooked dishes" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
       </div>
     </div>
   </div>
 </section>
 
-<section id="pricing" class="pricing">
-  <div class="inner">
-    <div class="intro">
-      <p class="label" style="margin:0">Registration · 17 places</p>
-      <h2 class="h2">Join us at the water</h2>
-      <p>Every price includes accommodation, meals, and the daily entry fee that supports the conservation of El Refugio.</p>
+<!-- PRICING -->
+<section id="pricing" style="background: #6b3a2e url(../media/grain.webp); background-blend-mode: multiply; color: #f3e9da; padding: 140px 32px 150px">
+  <div style="max-width: 1000px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 44px; text-align: center">
+    <div style="display: flex; flex-direction: column; gap: 14px; max-width: 660px"><p style="margin: 0; font-family: 'IM Fell English', serif; font-style: italic; font-size: 20px; color: #d8c4a0">sixteen places</p><h2 style="margin: 0; font-family: 'IM Fell English', serif; font-weight: 300; font-size: 46px; line-height: 1.1">Join us at the water</h2><p style="margin: 0; font-size: 17px; line-height: 1.8; opacity: .92">Every price includes accommodation, meals, and the daily entry fee that supports the conservation of El Refugio.</p></div>
+    <div style="width: 100%; max-width: 780px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px">
+      <div style="position: relative; background: #f3e9da url(../media/grain.webp); background-blend-mode: multiply; color: #4a2c27; padding: 44px 30px 36px; outline: 1px solid rgba(74,44,39,.35); outline-offset: -10px"><p style="margin: 0; font-family: 'IM Fell English', serif; font-style: italic; font-size: 20px; color: #6b3a2e">early bird</p><p style="margin: 8px 0; font-family: 'IM Fell English', serif; font-size: 54px; line-height: 1">$680</p><p style="margin: 0; font-size: 14px">USD · until <strong style="font-weight: 600">February 28, 2027</strong></p></div>
+      <div style="padding: 44px 30px 36px; border: 1px solid rgba(243,233,218,.45); outline: 1px solid rgba(243,233,218,.2); outline-offset: -10px"><p style="margin: 0; font-family: 'IM Fell English', serif; font-style: italic; font-size: 20px; color: #d8c4a0">regular</p><p style="margin: 8px 0; font-family: 'IM Fell English', serif; font-size: 54px; line-height: 1">$780</p><p style="margin: 0; font-size: 14px; opacity: .9">USD · from March 1, 2027</p></div>
     </div>
-    <div class="tiers">
-      <div class="tier early"><span class="badge">Save $100</span><p class="label" style="margin:0">Early bird</p><p class="price">$680</p><p class="small">USD · <strong>until February 28, 2027</strong></p></div>
-      <div class="tier"><p class="label" style="margin:0">Regular</p><p class="price">$780</p><p class="small">USD · from March 1, 2027</p></div>
-    </div>
-    <p class="nudge">Reserving early helps us prepare the space with care, and saves you $100.</p>
-    <p class="note">Flights and the airport shuttle are not included. We'll help you arrange a shuttle to and from Los Cabos airport.</p>
-    <form id="prereg" class="prereg" action="https://docs.google.com/forms/d/e/1FAIpQLSf2WUZeuk9kmi06vM2APrdLRm_qcRhYSkZTEUDld72aDD8SIg/formResponse" method="post" data-thanks="prereg-thanks" data-oops="prereg-oops">
-      <label for="prereg-email">Registration isn't open just yet. Leave your email to pre-register, and we'll reach out as soon as it opens, <em>by December 25.</em></label>
-      <div class="row">
-        <input id="prereg-email" name="entry.519187846" type="email" required autocomplete="email" placeholder="your@email.com">
-        <button type="submit">Pre-register</button>
-      </div>
-    </form>
-    <p id="prereg-thanks" class="thanks" hidden>thank you, you're on the list. we'll write by December 25.</p>
-    <p id="prereg-oops" hidden>Something went quiet on the way. Please try once more.</p>
+    <p style="margin: 0; font-family: 'IM Fell English', serif; font-style: italic; font-size: 19px; line-height: 1.5">Reserving early helps us prepare the space with care, and saves you $100.</p>
+    <p style="margin: 0; max-width: 620px; font-size: 15px; line-height: 1.8; opacity: .85">Flights and the airport shuttle are not included. We'll help you arrange a shuttle to and from Los Cabos airport.</p>
+    <a href="https://docs.google.com/forms/d/1ow7PQaJ1oOuFO8rkJEd5pLHJytJVs_vfEiaYfqU1G6o/viewform" target="_blank" rel="noopener" style="padding: 20px 52px; border-radius: 999px; background: #f3e9da; color: #6b3a2e; font-size: 14px; font-weight: 400; letter-spacing: .16em; text-transform: uppercase">Reserve your place →</a>
   </div>
 </section>
 
-<section id="faq" class="faq">
-  <header class="center">
-    <p class="label">Questions</p>
-    <h2 class="h2">FAQ</h2>
-    <p class="hint">Tap a question to open it</p>
-  </header>
-  <div>
-    <details><summary><span>Who is this for?</span><span class="ic" aria-hidden="true">+</span></summary><p>Dancers, makers, water creatures, dreamers, and anyone craving a long drink of creativity. You don't need a title or a portfolio, only curiosity and a desire to drop into co-creative play.</p></details>
-    <details><summary><span>Do I need experience?</span><span class="ic" aria-hidden="true">+</span></summary><p>No, you don't. It helps to have some kind of somatic or movement practice behind you.</p></details>
-    <details><summary><span>Do I need to be an artist to join an art residency?</span><span class="ic" aria-hidden="true">+</span></summary><p>No. Here, art is a way of listening and playing, open to anyone curious to make something with water, land and each other.</p></details>
-    <details><summary><span>What will we actually do all day?</span><span class="ic" aria-hidden="true">+</span></summary><p>OASIS is less about doing and more about being: in our bodies, in nature, and with each other. From that place of receptivity, we'll dance on land and in water, make art from whatever the canyon offers, and explore the territory with the guardians of El Refugio. In between, we'll share meals and take plenty of time to rest, wander and simply be.</p></details>
-    <details><summary><span>Do I need to be a strong swimmer?</span><span class="ic" aria-hidden="true">+</span></summary><p>Not at all. There's no deep diving or distance swimming. Our water practices are gentle, and you're always welcome to join from the shallows, or simply float.</p></details>
-    <details><summary><span>What's the food like?</span><span class="ic" aria-hidden="true">+</span></summary><p>Home-cooked meals from the Rancho's kitchen, made with care and shared around one table. Please let us know about any dietary needs ahead of time, because the ranch buys ingredients especially for our group.</p></details>
-    <details><summary><span>What's the weather like in June?</span><span class="ic" aria-hidden="true">+</span></summary><p>Hot and dry during the day, with cooler evenings in the canyon. The reservoir is the perfect place to cool off.</p></details>
-    <details><summary><span>How do I get there?</span><span class="ic" aria-hidden="true">+</span></summary><p>Fly into Los Cabos International Airport (SJD). From there it's about an hour and a half to El Refugio: north along the highway to the village of Santiago, then around 30 bumpy, beautiful minutes up a dirt road into San Dionisio Canyon. Think of the road as the start of slowing down. We'll help you share a shuttle with other participants.</p></details>
+<!-- FAQ -->
+<section id="faq" style="max-width: 820px; margin: 0 auto; padding: 144px 24px 160px">
+  <div style="text-align: center; margin-bottom: 48px">
+    <p style="margin: 0 0 14px; font-family: 'IM Fell English', serif; font-style: italic; font-size: 20px; letter-spacing: 0; color: #6b3a2e">questions</p>
+    <h2 style="margin: 0 0 14px; font-family: 'IM Fell English', serif; font-weight: 300; font-size: 46px; line-height: 1.1">FAQ</h2>
+    <p style="margin: 0; font-size: 13px; letter-spacing: .06em; color: #7a5a50">Tap a question to open it</p>
+  </div>
+  <div style="display: flex; flex-direction: column">
+    <details class="faq" style="border-top: 1px solid rgba(107,58,46,.3);">
+      <summary style="display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 44px; padding: 24px 0; cursor: pointer; list-style: none">
+        <span style="font-family: 'IM Fell English', serif; font-weight: 400; font-size: 24px; line-height: 1.3">Who is this for?</span>
+        <span class="faq-icon" aria-hidden="true" style="flex: 0 0 auto; width: 36px; height: 36px; border: 1px solid #6b3a2e; color: #6b3a2e; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 20px; line-height: 1">+</span>
+      </summary>
+      <p style="margin: 0; padding: 0 60px 28px 0; font-size: 16px; line-height: 1.8">Dancers, makers, water creatures, dreamers, and anyone craving a long drink of creativity. You don't need a title or a portfolio, only curiosity and a desire to drop into co-creative play.</p>
+    </details>
+    <details class="faq" style="border-top: 1px solid rgba(107,58,46,.3);">
+      <summary style="display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 44px; padding: 24px 0; cursor: pointer; list-style: none">
+        <span style="font-family: 'IM Fell English', serif; font-weight: 400; font-size: 24px; line-height: 1.3">Do I need experience?</span>
+        <span class="faq-icon" aria-hidden="true" style="flex: 0 0 auto; width: 36px; height: 36px; border: 1px solid #6b3a2e; color: #6b3a2e; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 20px; line-height: 1">+</span>
+      </summary>
+      <p style="margin: 0; padding: 0 60px 28px 0; font-size: 16px; line-height: 1.8">No, you don't. It helps to have some kind of somatic or movement practice behind you.</p>
+    </details>
+    <details class="faq" style="border-top: 1px solid rgba(107,58,46,.3);">
+      <summary style="display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 44px; padding: 24px 0; cursor: pointer; list-style: none">
+        <span style="font-family: 'IM Fell English', serif; font-weight: 400; font-size: 24px; line-height: 1.3">Do I need to be an artist to join an art residency?</span>
+        <span class="faq-icon" aria-hidden="true" style="flex: 0 0 auto; width: 36px; height: 36px; border: 1px solid #6b3a2e; color: #6b3a2e; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 20px; line-height: 1">+</span>
+      </summary>
+      <p style="margin: 0; padding: 0 60px 28px 0; font-size: 16px; line-height: 1.8">No. Here, art is a way of listening and playing, open to anyone curious to make something with water, land and each other.</p>
+    </details>
+    <details class="faq" style="border-top: 1px solid rgba(107,58,46,.3);">
+      <summary style="display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 44px; padding: 24px 0; cursor: pointer; list-style: none">
+        <span style="font-family: 'IM Fell English', serif; font-weight: 400; font-size: 24px; line-height: 1.3">What will we actually do all day?</span>
+        <span class="faq-icon" aria-hidden="true" style="flex: 0 0 auto; width: 36px; height: 36px; border: 1px solid #6b3a2e; color: #6b3a2e; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 20px; line-height: 1">+</span>
+      </summary>
+      <p style="margin: 0; padding: 0 60px 28px 0; font-size: 16px; line-height: 1.8">OASIS is less about doing and more about being: in our bodies, in nature, and with each other. From that place of receptivity, we'll dance on land and in water, make art from whatever the canyon offers, and explore the territory with the guardians of El Refugio. In between, we'll share meals and take plenty of time to rest, wander and simply be.</p>
+    </details>
+    <details class="faq" style="border-top: 1px solid rgba(107,58,46,.3);">
+      <summary style="display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 44px; padding: 24px 0; cursor: pointer; list-style: none">
+        <span style="font-family: 'IM Fell English', serif; font-weight: 400; font-size: 24px; line-height: 1.3">Do I need to be a strong swimmer?</span>
+        <span class="faq-icon" aria-hidden="true" style="flex: 0 0 auto; width: 36px; height: 36px; border: 1px solid #6b3a2e; color: #6b3a2e; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 20px; line-height: 1">+</span>
+      </summary>
+      <p style="margin: 0; padding: 0 60px 28px 0; font-size: 16px; line-height: 1.8">Not at all. There's no deep diving or distance swimming. Our water practices are gentle, and you're always welcome to join from the shallows, or simply float.</p>
+    </details>
+        <details class="faq" style="border-top: 1px solid rgba(107,58,46,.3);">
+      <summary style="display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 44px; padding: 24px 0; cursor: pointer; list-style: none">
+        <span style="font-family: 'IM Fell English', serif; font-weight: 400; font-size: 24px; line-height: 1.3">What's the weather like in June?</span>
+        <span class="faq-icon" aria-hidden="true" style="flex: 0 0 auto; width: 36px; height: 36px; border: 1px solid #6b3a2e; color: #6b3a2e; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 20px; line-height: 1">+</span>
+      </summary>
+      <p style="margin: 0; padding: 0 60px 28px 0; font-size: 16px; line-height: 1.8">Hot and dry during the day, with cooler evenings in the canyon. The reservoir is the perfect place to cool off.</p>
+    </details>
+    <details class="faq" style="border-top: 1px solid rgba(107,58,46,.3); border-bottom: 1px solid rgba(74,44,39,.28);">
+      <summary style="display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 44px; padding: 24px 0; cursor: pointer; list-style: none">
+        <span style="font-family: 'IM Fell English', serif; font-weight: 400; font-size: 24px; line-height: 1.3">How do I get there?</span>
+        <span class="faq-icon" aria-hidden="true" style="flex: 0 0 auto; width: 36px; height: 36px; border: 1px solid #6b3a2e; color: #6b3a2e; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 20px; line-height: 1">+</span>
+      </summary>
+      <p style="margin: 0; padding: 0 60px 28px 0; font-size: 16px; line-height: 1.8">Fly into Los Cabos International Airport (SJD). From there it's about an hour and a half to El Refugio: north along the highway to the village of Santiago, then around 30 bumpy, beautiful minutes up a dirt road into San Dionisio Canyon. Think of the road as the start of slowing down. We'll help you share a shuttle with other participants.</p>
+    </details>
   </div>
 </section>
 
-<section class="gallery">
-  <p class="label center" style="margin:0">Gallery</p>
-  <div class="grid">
-    <img src="../media/oasis/gallery-1.webp" alt="Clear water running between granite boulders" loading="lazy">
-    <img src="../media/oasis/gallery-2.webp" alt="Hands and bodies drifting in dark water" loading="lazy">
-    <img src="../media/oasis/gallery-3.webp" alt="Water spilling between boulders, seen from the surface" loading="lazy">
-    <img src="../media/oasis/gallery-4.webp" alt="Two swimmers floating in dark water" loading="lazy">
-    <img src="../media/oasis/gallery-5.webp" alt="Shallow clear water over sand and a pale boulder" loading="lazy">
-    <img src="../media/oasis/gallery-6.webp" alt="Two bodies entwined, drifting in dark water" loading="lazy" class="g6">
-    <img src="../media/oasis/gallery-7.webp" alt="Resting beneath the roots of a great tree" loading="lazy">
-    <img src="../media/oasis/gallery-8.webp" alt="A swimmer reaching up from dark water" loading="lazy">
-    <img src="../media/oasis/gallery-9.webp" alt="Sand, stone and water under an evening sky" loading="lazy">
+<!-- GALLERY -->
+<section style="background: #efe5d8 url(../media/grain.webp); background-blend-mode: multiply; padding: 104px 64px 112px">
+  <p style="margin: 0 0 44px; text-align: center; font-family: 'IM Fell English', serif; font-style: italic; font-size: 20px; color: #6b3a2e">moments from the water</p>
+  <div style="max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px">
+    <img src="../media/oasis/v2/c455c2b665.webp" alt="A woman standing on pale granite above the green pool, under a blue sky" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 55%; display: block; box-shadow: 0 6px 18px rgba(74,44,39,.16);">
+    <img src="../media/oasis/v2/d98c9765be.webp" alt="Hands and bodies drifting in dark water" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; box-shadow: 0 6px 18px rgba(74,44,39,.16);">
+    <img src="../media/oasis/v2/4b5b8ed5a8.webp" alt="Bodies resting together across sunlit granite by the water, a palm above" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 45%; display: block; box-shadow: 0 6px 18px rgba(74,44,39,.16);">
+    <div style="overflow: hidden; aspect-ratio: 4 / 3; box-shadow: 0 6px 18px rgba(74,44,39,.16);"><img src="../media/oasis/v2/e793e31c85.webp" alt="Two swimmers floating in dark water" style="width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.2); transform-origin: center"></div>
+    <img src="../media/oasis/v2/cf1707bccf.webp" alt="Resting beneath the roots of a great tree" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; box-shadow: 0 6px 18px rgba(74,44,39,.16);">
+    <img src="../media/oasis/v2/4b861b361c.webp" alt="A woman in a sun hat resting her hand on a grazing horse among boulders" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 55%; display: block; box-shadow: 0 6px 18px rgba(74,44,39,.16);">
+    <img src="../media/oasis/v2/b033620e2d.webp" alt="Shallow clear water over sand and a pale boulder" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; box-shadow: 0 6px 18px rgba(74,44,39,.16);">
+    <img src="../media/oasis/v2/8864bb84c8.webp" alt="A swimmer reaching up from dark water" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; box-shadow: 0 6px 18px rgba(74,44,39,.16);">
+    <img src="../media/oasis/v2/9820387e08.webp" alt="Sand, stone and water under an evening sky" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; box-shadow: 0 6px 18px rgba(74,44,39,.16);">
   </div>
 </section>
 
-<section id="join" class="closing">
-  <div class="inner">
-    <p class="lines">Come to rest.<br>Come to play.<br>Leave with your creativity replenished.</p>
-    <form id="invite" data-thanks="thanks" data-oops="oops" action="https://docs.google.com/forms/d/e/1FAIpQLSf2WUZeuk9kmi06vM2APrdLRm_qcRhYSkZTEUDld72aDD8SIg/formResponse" method="post">
-      <label for="email">Not ready yet? Leave your email to be the first to hear more. <em>We promise, no spam.</em></label>
-      <div class="row">
-        <input id="email" name="entry.519187846" type="email" required autocomplete="email" placeholder="your@email.com">
-        <button type="submit">Notify me</button>
-      </div>
-    </form>
-    <p id="thanks" class="thanks" hidden>thank you, we'll write when the water is ready.</p>
-    <p id="oops" hidden>Something went quiet on the way. Please try once more.</p>
+<!-- CLOSING + EMAIL -->
+<section style="position: relative; height: 800px; background: url(../media/oasis/v2/7aaba6e578.webp) center 40% / cover; color: #4a2c27">
+  <div style="position: absolute; left: 0; right: 0; top: 140px; text-align: center; padding: 0 24px">
+    <h2 style="margin: 0; font-family: 'IM Fell English', serif; font-weight: 400; font-style: italic; font-size: 112px; line-height: 1; padding: .06em .12em .1em">oasis</h2>
+    <p style="margin: 2px 0 10px; font-family: 'IM Fell English', serif; font-weight: 400; font-size: 26px; letter-spacing: .28em; text-indent: .28em; text-transform: uppercase; color: #3a221d; text-shadow: 0 0 18px rgba(243,236,226,.9)">Water Arts Residency</p>
+        <div style="margin-top: 26px; display: flex; gap: 14px; justify-content: center; flex-wrap: wrap"><a href="#pricing" style="display: inline-block; padding: 16px 38px; border: 1px solid #4a2c27; border-radius: 999px; color: #4a2c27; font-size: 12px; font-weight: 400; letter-spacing: .14em; text-transform: uppercase; background: rgba(243,236,226,.35)">Reserve your place →</a><a href="https://docs.google.com/forms/d/1ow7PQaJ1oOuFO8rkJEd5pLHJytJVs_vfEiaYfqU1G6o/viewform" target="_blank" rel="noopener" style="display: inline-block; padding: 16px 38px; border: 1px solid #4a2c27; border-radius: 999px; color: #f3e9da; font-size: 12px; font-weight: 400; letter-spacing: .14em; text-transform: uppercase; background: #4a2c27">Sign up</a></div>
+    <p style="display: inline-block; margin: 18px 0 0; padding: 14px 70px; font-weight: 500; font-size: 17px; line-height: 1.6; letter-spacing: .14em; text-transform: uppercase; color: #1f1214; background: radial-gradient(ellipse 50% 50% at 50% 50%, rgba(243,236,226,.62), rgba(243,236,226,0) 100%)">June 8 – 11, 2027<br>El Refugio · Baja California Sur, Mexico</p>
   </div>
 </section>
-</main>
 
-<aside id="ebar" class="ebar" role="region" aria-label="Early bird reminder" hidden>
-  <span class="eb-l">Early bird</span>
-  <span class="eb-p">$680</span>
-  <span class="eb-d">until <strong>February 28, 2027</strong></span>
-  <a class="eb-a" href="#pricing">Join us</a>
-  <button class="eb-x" type="button" aria-label="Close the early bird reminder">×</button>
-</aside>
-
-<footer>
-  <div class="brand"><span>Tidal Body</span><span>Gatherings · 2027</span></div>
-  <a class="pill" href="#pricing">Join Oasis</a>
-  <div class="links"><a href="/remembrance/">Remembrance</a><a href="/oasis/">Oasis</a></div>
+<!-- FOOTER -->
+<footer style="max-width: 1200px; margin: 0 auto; padding: 64px 32px 48px; display: flex; justify-content: space-between; align-items: center; gap: 32px; flex-wrap: wrap; font-size: 12px; letter-spacing: .08em; text-transform: uppercase">
+  <div style="display: flex; flex-direction: column; gap: 10px">
+    <span style="display: inline-flex; align-items: center; gap: 14px;"><svg viewBox="0 0 100 100" width="48" height="48" aria-hidden="true" style="display: block; flex: 0 0 auto" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M52 49 c-3 -3 -8 -1 -8 3 c0 6 8 9 13 5 c7 -5 5 -16 -3 -20 c-10 -5 -22 2 -23 13 c-1 13 11 22 23 20 c10 -2 17 -10 18 -20" stroke-width="5.5"></path><path d="M37 21 c8 -6 20 -8 28 -4" stroke-width="7"></path><path d="M24 37 c-6 12 -4 26 6 36" stroke-width="7"></path><path d="M78 34 c4 6 5 13 3 20" stroke-width="6"></path><path d="M43 86 c6 -3 12 3 18 0" stroke-width="6"></path><circle cx="76" cy="70" r="4.5" fill="currentColor" stroke="none"></circle><circle cx="68" cy="79" r="2" fill="currentColor" stroke="none"></circle><circle cx="30" cy="18" r="3" fill="currentColor" stroke="none"></circle><circle cx="22" cy="25" r="2.6" stroke-width="1.6"></circle></svg><span style="font-family: 'IM Fell English', serif; font-size: 22px; letter-spacing: 0.16em; text-transform: uppercase; line-height: 1">Tidal Body</span></span>
+    <span>Gatherings · 2027</span>
+  </div>
+  <a href="#pricing" style="padding: 15px 34px; border-radius: 999px; border: 1px solid #6b3a2e; background: transparent; color: #6b3a2e; font-weight: 400; letter-spacing: .14em">Join Oasis</a>
+  <div style="display: flex; gap: 28px; flex-wrap: wrap">
+    <a href="/remembrance/">Remembrance</a>
+    <a href="/oasis/">Oasis</a>
+    <a href="#">[ Instagram ]</a>
+    <a href="#">[ Email ]</a>
+  </div>
 </footer>
 
+</div>
+
+</div>
+<div class="M" id="mob">
+
+<div class="grain" style="width: 390px; position: relative; background-color: #efe5d8; color: #4a2c27; font-family: 'Jost', sans-serif; font-weight: 300; overflow-x: hidden">
+<div role="region" aria-label="Early bird reminder" style="position: absolute; top: 684px; left: 12px; right: 12px; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 10px 10px 18px; border-radius: 999px; background: rgba(251,247,240,.72); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,.55); color: #3a2226; box-shadow: 0 10px 28px rgba(36,18,22,.16); text-shadow: none">
+  <span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'IM Fell English', serif; font-size: 17px; line-height: 1">Early bird $680</span><span style="font-size: 10px; letter-spacing: .06em">until <strong style="font-weight: 600">Feb 28</strong></span></span>
+  <a href="#m-pricing" style="padding: 11px 16px; border-radius: 999px; background: #6b3a2e; color: #fbf7f0; font-size: 10px; font-weight: 400; letter-spacing: .14em; text-transform: uppercase; white-space: nowrap">Join us</a>
+</div>
+
+<section style="height: 760px; background: url(../media/oasis/v2/7aaba6e578.webp) 30% 30% / cover; color: #3a2226; position: relative">
+  <nav style="display: flex; justify-content: space-between; align-items: center; padding: 14px 20px; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; text-shadow: 0 0 12px rgba(243,236,226,.9)">
+    <a href="/" aria-label="Tidal Body home" style="color: #3a2226; padding: 8px 0; display: inline-flex"><svg viewBox="0 0 100 100" width="44" height="44" aria-hidden="true" style="display: block; flex: 0 0 auto" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M52 49 c-3 -3 -8 -1 -8 3 c0 6 8 9 13 5 c7 -5 5 -16 -3 -20 c-10 -5 -22 2 -23 13 c-1 13 11 22 23 20 c10 -2 17 -10 18 -20" stroke-width="5.5"></path><path d="M37 21 c8 -6 20 -8 28 -4" stroke-width="7"></path><path d="M24 37 c-6 12 -4 26 6 36" stroke-width="7"></path><path d="M78 34 c4 6 5 13 3 20" stroke-width="6"></path><path d="M43 86 c6 -3 12 3 18 0" stroke-width="6"></path><circle cx="76" cy="70" r="4.5" fill="currentColor" stroke="none"></circle><circle cx="68" cy="79" r="2" fill="currentColor" stroke="none"></circle><circle cx="30" cy="18" r="3" fill="currentColor" stroke="none"></circle><circle cx="22" cy="25" r="2.6" stroke-width="1.6"></circle></svg></a>
+    <button type="button" aria-label="Open menu" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0; border: 0; background: none; color: #3a2226; font: 400 11px 'Jost', sans-serif; letter-spacing: .12em; text-transform: uppercase">Menu <svg width="22" height="12" viewBox="0 0 22 12" aria-hidden="true"><path d="M0 1h22M0 11h22" stroke="#3a2226" stroke-width="1"/></svg></button>
+  </nav>
+  <div style="position: absolute; left: 0; right: 0; top: 150px; text-align: center; padding: 0 16px">
+    <h1 style="margin: 0; font-family: 'IM Fell English', serif; font-weight: 400; font-size: 92px; line-height: 1; padding: .06em .12em .1em; font-style: italic; letter-spacing: .01em; color: #3a2226">oasis</h1>
+    <h2 style="display: inline-block; margin: 6px 0 0; padding: 12px 20px; font-family: 'IM Fell English', serif; font-weight: 700; font-size: 17px; line-height: 1.25; white-space: nowrap; letter-spacing: .08em; text-transform: uppercase; color: #1f1214; background: radial-gradient(ellipse 50% 50% at 50% 50%, rgba(243,236,226,.62), rgba(243,236,226,0) 100%); text-shadow: 0 0 10px rgba(243,236,226,.8)">Water Arts Residency</h2>
+  </div>
+</section>
+
+<section style="background: #6b3a2e url(../media/grain.webp); background-blend-mode: multiply; color: #ece4d8; padding: 88px 28px 96px; text-align: center">
+  <div style="margin: 0 auto 44px; width: 296px; height: 380px; border: 1px solid rgba(230,211,189,.55); padding: 12px"><div style="position: relative; width: 100%; height: 100%; overflow: hidden"><img src="../media/oasis/v2/d4e5c9396c.webp" alt="Two dancers curled together, floating in clear water" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transform: scale(1.15); transform-origin: center 30%"></div></div>
+  <p style="margin: 0 0 30px; font-family: 'IM Fell English', serif; font-weight: 400; font-size: 19px; line-height: 1.5; color: #ece4d8">June 8 – 11, 2027<br>Baja California Sur, Mexico</p>
+  <p style="margin: 0 0 18px; font-family: 'Jost', sans-serif; font-weight: 600; font-size: 15px; line-height: 1.75; color: #ece4d8">Four days. One hidden reservoir. A rustic eco-ranch in Baja California Sur.</p>
+  <p style="margin: 0; font-size: 15px; line-height: 1.75; color: #ece4d8; opacity: .85">Replenish your inner oasis and drop into creative play with us. Through dance on land and in water, we make space for creative reimagining, inspired by nature and her wild rhythms that bring us closer to our own.</p>
+</section>
+
+<div class="film"><img src="../media/oasis/v2/67b4bcabe1.webp" alt="Water spilling between boulders, seen from the surface" style="display: block; width: 100%; height: 380px; object-position: center 60%; object-fit: cover"></div>
+
+<section style="padding: 88px 0 96px">
+  <div style="padding: 0 28px; margin-bottom: 36px; text-align: center">
+    <p style="margin: 0 0 12px; font-family: 'IM Fell English', serif; font-style: italic; font-size: 18px; letter-spacing: 0; color: #6b3a2e">merging rivers</p>
+    <h2 style="margin: 0 0 16px; font-family: 'IM Fell English', serif; font-weight: 300; font-size: 32px; line-height: 1.1">Our Creative Practices</h2>
+    <p style="margin: 0; font-family: 'IM Fell English', serif; font-size: 18px; line-height: 1.5">Our days are woven from these practices, with spacious time to rest in between, enjoy shared meals, and create room for the unexpected to emerge. Every practice is offered both as guided classes and as open jams, with gentle guidance to shape our collective space.</p>
+    <p style="margin: 12px 0 0; font-size: 12px; letter-spacing: .06em; color: #7a5a50">Swipe through · tap ＋ to read more</p>
+  </div>
+  <div class="swipe" style="display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 45px 8px">
+    <article style="position: relative; flex: 0 0 300px; height: 420px; overflow: hidden; color: #fbf4ea; scroll-snap-align: center">
+      <img src="../media/oasis/v2/9e9cca43f4.webp" alt="Two dancers moving among dark boulders at the sea's edge, one curled against a stone" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 72%;">
+      <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(40,22,26,0) 35%, rgba(40,22,26,.82) 100%)"></div>
+      <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 24px; display: flex; flex-direction: column; gap: 10px; text-shadow: 0 1px 12px rgba(36,18,22,.4)">
+        <span style="font-size: 11px; letter-spacing: .14em">01 / 03</span>
+        <h3 style="margin: 0; font-family: 'IM Fell English', serif; font-weight: 400; font-size: 26px; line-height: 1.1">Becoming earth body</h3>
+        <ul style="list-style: none; margin: 4px 0 0; padding: 0"><li style="padding: 9px 0; border-top: 1px solid rgba(251,244,234,.45); font-size: 12px; letter-spacing: .12em; text-transform: uppercase">Ecosomatics</li><li style="padding: 9px 0; border-top: 1px solid rgba(251,244,234,.45); font-size: 12px; letter-spacing: .12em; text-transform: uppercase">Land art rituals</li></ul>
+      </div>
+      <button type="button" data-toggle="m0" aria-expanded="false" aria-label="Read more about Becoming earth body" style="position: absolute; top: 16px; right: 16px; z-index: 3; width: 44px; height: 44px; border: 1px solid rgba(251,244,234,.85); border-radius: 50%; background: rgba(40,22,26,.4); color: #fbf4ea; font-size: 22px; line-height: 1; cursor: pointer">+</button>
+      <div data-panel="m0" hidden>
+        <div style="position: absolute; inset: 0; z-index: 2; background: #6b3a2e url(../media/grain.webp); background-blend-mode: multiply; padding: 60px 20px 18px; display: flex; flex-direction: column; gap: 6px; overflow-y: auto"><p style="margin: 0; font-family: 'Jost', sans-serif; font-weight: 300; font-size: 15px; line-height: 1.6">We rest into nature's deep time,<br>listening to the land<br>and to each other,<br>as one living body.<br>From there we move,<br>sensing the genius of the place,<br>letting rituals and installations<br>arise from what is at hand,<br>in the spirit of Butoh<br>and Body Weather.</p><p style="margin: auto 0 0; padding-top: 12px; border-top: 1px solid rgba(251,244,234,.35); font-size: 15px; letter-spacing: 0; text-transform: none; font-family: 'IM Fell English', serif; font-style: italic">ecosomatics · land art rituals</p></div>
+      </div>
+    </article>
+    <article style="position: relative; flex: 0 0 300px; height: 420px; overflow: hidden; color: #fbf4ea; scroll-snap-align: center">
+      <img src="../media/oasis/v2/92127febb4.webp" alt="Underwater, one person gently holds another in clear turquoise water" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; filter: hue-rotate(-10deg) contrast(.94) saturate(.8) sepia(.16) brightness(1.06)"><div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; background: #3fb3a6; mix-blend-mode: soft-light; opacity: .4"></div>
+      <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(40,22,26,0) 35%, rgba(40,22,26,.82) 100%)"></div>
+      <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 24px; display: flex; flex-direction: column; gap: 10px; text-shadow: 0 1px 12px rgba(36,18,22,.4)">
+        <span style="font-size: 11px; letter-spacing: .14em">02 / 03</span>
+        <h3 style="margin: 0; font-family: 'IM Fell English', serif; font-weight: 400; font-size: 26px; line-height: 1.1">Aqua-dellic care</h3>
+        <ul style="list-style: none; margin: 4px 0 0; padding: 0"><li style="padding: 9px 0; border-top: 1px solid rgba(251,244,234,.45); font-size: 12px; letter-spacing: .12em; text-transform: uppercase">Aquatic bodywork</li><li style="padding: 9px 0; border-top: 1px solid rgba(251,244,234,.45); font-size: 12px; letter-spacing: .12em; text-transform: uppercase">Water dance</li></ul>
+      </div>
+      <button type="button" data-toggle="m1" aria-expanded="false" aria-label="Read more about Aqua-dellic care" style="position: absolute; top: 16px; right: 16px; z-index: 3; width: 44px; height: 44px; border: 1px solid rgba(251,244,234,.85); border-radius: 50%; background: rgba(40,22,26,.4); color: #fbf4ea; font-size: 22px; line-height: 1; cursor: pointer">+</button>
+      <div data-panel="m1" hidden>
+        <div style="position: absolute; inset: 0; z-index: 2; background: #6b3a2e url(../media/grain.webp); background-blend-mode: multiply; padding: 60px 20px 18px; display: flex; flex-direction: column; gap: 6px; overflow-y: auto"><p style="margin: 0; font-family: 'Jost', sans-serif; font-weight: 300; font-size: 15px; line-height: 1.6">Melt into the sweet waters<br>of the reservoir,<br>floating, weightless,<br>holding and being held,<br>dwelling in the aqua-delic,<br>quiet and wild,<br>exploring the memory of water,<br>practicing collective care,<br>we move together<br>as one soft membrane.</p><p style="margin: auto 0 0; padding-top: 12px; border-top: 1px solid rgba(251,244,234,.35); font-size: 15px; letter-spacing: 0; text-transform: none; font-family: 'IM Fell English', serif; font-style: italic">aquatic bodywork · water dance</p></div>
+      </div>
+    </article>
+    <article style="position: relative; flex: 0 0 300px; height: 420px; overflow: hidden; color: #fbf4ea; scroll-snap-align: center">
+      <img src="../media/oasis/v2/1b603fe76f.webp" alt="Four dancers leaning into one another in contact, among tall wind-swept grasses" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%;">
+      <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(40,22,26,0) 35%, rgba(40,22,26,.82) 100%)"></div>
+      <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 24px; display: flex; flex-direction: column; gap: 10px; text-shadow: 0 1px 12px rgba(36,18,22,.4)">
+        <span style="font-size: 11px; letter-spacing: .14em">03 / 03</span>
+        <h3 style="margin: 0; font-family: 'IM Fell English', serif; font-weight: 400; font-size: 26px; line-height: 1.1">Creative ensemble</h3>
+        <ul style="list-style: none; margin: 4px 0 0; padding: 0"><li style="padding: 9px 0; border-top: 1px solid rgba(251,244,234,.45); font-size: 12px; letter-spacing: .12em; text-transform: uppercase">Contact improvisation</li><li style="padding: 9px 0; border-top: 1px solid rgba(251,244,234,.45); font-size: 12px; letter-spacing: .12em; text-transform: uppercase">Shared gifts</li></ul>
+      </div>
+      <button type="button" data-toggle="m2" aria-expanded="false" aria-label="Read more about Creative ensemble" style="position: absolute; top: 16px; right: 16px; z-index: 3; width: 44px; height: 44px; border: 1px solid rgba(251,244,234,.85); border-radius: 50%; background: rgba(40,22,26,.4); color: #fbf4ea; font-size: 22px; line-height: 1; cursor: pointer">+</button>
+      <div data-panel="m2" hidden>
+        <div style="position: absolute; inset: 0; z-index: 2; background: #6b3a2e url(../media/grain.webp); background-blend-mode: multiply; padding: 60px 20px 18px; display: flex; flex-direction: column; gap: 6px; overflow-y: auto"><p style="margin: 0; font-family: 'Jost', sans-serif; font-weight: 300; font-size: 15px; line-height: 1.6">Beneath a great tree,<br>creative space-making<br>on an open-air dance floor.<br>Here we listen<br>for each other's genius:<br>in contact improvisation jams<br>and Contemplative Dance Practice,<br>with sound, paint and poetry.<br>Simple scores hold the space;<br>the rest emerges between us.</p><p style="margin: auto 0 0; padding-top: 12px; border-top: 1px solid rgba(251,244,234,.35); font-size: 15px; letter-spacing: 0; text-transform: none; font-family: 'IM Fell English', serif; font-style: italic">contact improvisation · shared gifts</p></div>
+      </div>
+    </article>
+  </div>
+  <div aria-hidden="true" style="display: flex; justify-content: center; gap: 8px; margin-top: 22px"><span style="width: 18px; height: 2px; background: #4a2c27"></span><span style="width: 18px; height: 2px; background: rgba(74,44,39,.3)"></span><span style="width: 18px; height: 2px; background: rgba(74,44,39,.3)"></span></div>
+</section>
+
+<section style="background: #e8d5c4 url(../media/grain.webp); background-blend-mode: multiply; border-top: 1px solid rgba(107,58,46,.45); border-bottom: 1px solid rgba(107,58,46,.45); padding: 72px 22px 80px; text-align: center">
+  <img src="../media/oasis/v2/34fcf671b1.webp" alt="The Peace of Wild Things, a poem by Wendell Berry" style="display: block; width: 100%; height: auto">
+</section>
+
+</div>
+
+
+<div class="grain" style="width: 390px; background-color: #efe5d8; color: #4a2c27; font-family: 'Jost', sans-serif; font-weight: 300; overflow-x: hidden">
+<div style="position: relative; overflow: hidden"><video src="../media/oasis/break-water-dance.mp4" poster="../media/oasis/break-water-dance-poster.jpg" autoPlay muted loop playsInline aria-label="Seen from above, dancers float and hold one another in deep dark water" style="display: block; width: 100%; height: 320px; object-fit: cover; object-position: center; background: #1b2128; filter: grayscale(1) sepia(.38) contrast(.76) brightness(1.2)"></video></div>
+
+
+<section style="background: rgba(184,103,74,.07); padding: 0 0 88px">
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px"><img src="../media/oasis/v2/c727ccd693.webp" alt="A thin waterfall falling between pale granite into a green pool at El Refugio" style="display: block; width: 100%; height: 300px; object-fit: cover; object-position: center 85%"><img src="../media/oasis/v2/cdd4bb22e1.webp" alt="A still green pool beneath pale granite slabs, a lone palm and the Sierra beyond" style="display: block; width: 100%; height: 300px; object-fit: cover; object-position: center 60%"></div>
+  <div style="padding: 48px 28px 0; display: flex; flex-direction: column; gap: 18px">
+    <p style="margin: 0 0 12px; margin-bottom: 0; font-family: 'IM Fell English', serif; font-style: italic; font-size: 18px; letter-spacing: 0; color: #6b3a2e">the place</p>
+    <h2 style="margin: 0; font-family: 'IM Fell English', serif; font-weight: 300; font-size: 33px; line-height: 1.1">El Refugio</h2>
+    <p style="margin: 0; font-size: 16px; line-height: 1.8">A family-run eco-ranch in San Dionisio Canyon, high in the Sierra de la Laguna, a UNESCO biosphere reserve. Ranchero families have tended this land for generations: an organic garden, shade of mango trees, natural pools along the arroyo, and ancient cave paintings in the canyon nearby.</p>
+  </div>
+  <div style="margin: 40px 28px 0; padding-top: 40px; border-top: 1px solid rgba(74,44,39,.25); display: flex; flex-direction: column; gap: 18px">
+    <img src="../media/oasis/v2/80b0ed79b4.webp" alt="Two guardians of El Refugio, an elder woman seated in her apron and a smiling man in a wide-brimmed hat, in the shade of the rancho kitchen" style="display: block; width: 100%; height: 260px; object-fit: cover; object-position: center 45%">
+    <p style="margin: 0 0 12px; margin: 8px 0 0; font-family: 'IM Fell English', serif; font-style: italic; font-size: 18px; letter-spacing: 0; color: #6b3a2e">a walk with the guardians</p>
+    <p style="margin: 0; font-size: 16px; line-height: 1.8">We'll walk the canyon slowly with the guardians of El Refugio, listening to the history and ecology as it's been passed down through generations. We come as guests and listeners, honoring the land and letting it teach us. In receiving these stories, we become their stewards.</p>
+    <p style="margin: 0; font-family: 'IM Fell English', serif; font-style: italic; font-size: 19px; line-height: 1.5">We inherit the story of the place, and ripple it outwards.</p>
+  </div>
+</section>
+
+<section style="padding: 60px 24px 52px"><div style="text-align: center; margin-bottom: 24px"><p style="margin: 0 0 12px; font-family: 'IM Fell English', serif; font-style: italic; font-size: 18px; color: #6b3a2e">organizers and facilitators</p><h2 style="margin: 0; font-family: 'IM Fell English', serif; font-weight: 300; font-size: 33px; line-height: 1.1">Oasis' Team</h2></div><div style="display: grid; grid-template-columns: 96px minmax(0,1fr); gap: 16px; align-items: center; padding: 14px 0; border-top: 1px solid rgba(74,44,39,.25)"><div style="border: 1px solid rgba(107,58,46,.45); padding: 3px; width: 96px; height: 120px; box-sizing: border-box"><div style="overflow: hidden; width: 100%; height: 100%;"><img src="../media/oasis/v2/63e3ca6278.webp" alt="Portrait of Julia" style="width: 100%; height: 100%; object-fit: cover; display: block; object-position: center 85%; transform: scale(1.14); transform-origin: center bottom;"></div></div><div><h3 style="margin: 0 0 2px; font-family: 'IM Fell English', serif; font-weight: 400; font-size: 23px">Julia</h3><p style="margin: 0 0 6px; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: #7a5a50">Founder, Soul &amp; Sea Somatics</p><details class="st"><summary style="display: flex; align-items: center; min-height: 32px; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #6b3a2e; cursor: pointer; list-style: none">Read story +</summary><p style="margin: 8px 0 0; font-size: 14px; line-height: 1.6">A Baja-based deep water dancer, freediving instructor and breathwork facilitator with Colombian roots.</p><p style="margin: 12px 0 0; font-size: 14px; line-height: 1.7">Julia is a Baja-based Deep Water Dancer, certified freediving instructor, and breathwork facilitator with Colombian roots.</p><p style="margin: 12px 0 0; font-size: 14px; line-height: 1.7">She guides people into the water with calm clarity and a touch of playfulness, inviting softness, trust in the breath, and ease in movement.</p><p style="margin: 12px 0 0; font-size: 14px; line-height: 1.7">Beyond her ocean projects, she also co-leads expeditions to Mongolia to help bring clean drinking water to rural communities. Her life's work is a form of activism, supporting equal rights for humans, the Earth, and the more-than-human world.</p></details></div></div><div style="display: grid; grid-template-columns: 96px minmax(0,1fr); gap: 16px; align-items: center; padding: 14px 0; border-top: 1px solid rgba(74,44,39,.25)"><div style="border: 1px solid rgba(107,58,46,.45); padding: 3px; width: 96px; height: 120px; box-sizing: border-box"><div style="overflow: hidden; width: 100%; height: 100%;"><img src="../media/oasis/v2/80b147fb70.webp" alt="Portrait of Bethany" style="width: 100%; height: 100%; object-fit: cover; display: block; "></div></div><div><h3 style="margin: 0 0 2px; font-family: 'IM Fell English', serif; font-weight: 400; font-size: 23px">Bethany</h3><p style="margin: 0 0 6px; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: #7a5a50">Dancer &amp; aquatic bodyworker</p><details class="st"><summary style="display: flex; align-items: center; min-height: 32px; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #6b3a2e; cursor: pointer; list-style: none">Read story +</summary><p style="margin: 8px 0 0; font-size: 14px; line-height: 1.6">A Bali-based dancer and freediver, with roots in artistic swimming and a decade of dance and contemporary art in Indonesia.</p><p style="margin: 12px 0 0; font-size: 14px; line-height: 1.7">Bethany is a trained dancer, freediver, and aquatic bodyworker based in Bali, Indonesia. With roots in artistic swimming and a decade studying dance and contemporary art in Indonesia, she works at the intersection of collective practice and expressive arts.</p><p style="margin: 12px 0 0; font-size: 14px; line-height: 1.7">She supports residency and retreat projects, and guides individuals in unwinding and reconnecting through womb-like water immersion, somatic movement, and improvisation, cultivating rituals of collective care and co-creative, generative futures.</p></details></div></div><div style="display: grid; grid-template-columns: 96px minmax(0,1fr); gap: 16px; align-items: center; padding: 14px 0; border-top: 1px solid rgba(74,44,39,.25)"><div style="border: 1px solid rgba(107,58,46,.45); padding: 3px; width: 96px; height: 120px; box-sizing: border-box"><div style="overflow: hidden; width: 100%; height: 100%;"><img src="../media/oasis/v2/5791c9f731.webp" alt="Portrait of Jess Hepin" style="width: 100%; height: 100%; object-fit: cover; display: block; "></div></div><div><h3 style="margin: 0 0 2px; font-family: 'IM Fell English', serif; font-weight: 400; font-size: 23px">Jess Hepin</h3><p style="margin: 0 0 6px; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: #7a5a50">Freediving instructor &amp; artist</p><details class="st"><summary style="display: flex; align-items: center; min-height: 32px; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #6b3a2e; cursor: pointer; list-style: none">Read story +</summary><p style="margin: 8px 0 0; font-size: 14px; line-height: 1.6">A Molchanovs freediving instructor and water, dance and sound artist from Taiwan, based in Bali.</p><p style="margin: 12px 0 0; font-size: 14px; line-height: 1.7">Jess is an experienced freediving instructor and water, dance and sound artist from Taiwan. Her work is rooted in the embodiment of Eastern philosophy and deep ecology.</p><p style="margin: 12px 0 0; font-size: 14px; line-height: 1.7">She co-created several programs within the Subtle Waters project, supporting the emergence of creative expression through shared practice, and ripples of change from personal healing toward a world we hope to inhabit.</p><p style="margin: 12px 0 0; font-size: 14px; line-height: 1.7">She continues to meet depth with tenderness, gently restoring intimacy between the human body, psyche, and the living sea.</p></details></div></div></section>
+
+<!-- PICTURE BREAK -->
+<div class="film"><img src="../media/oasis/v2/28fbd23997.webp" alt="A group of women floating together in the green pool beneath pale granite boulders" style="display: block; width: 100%; height: 380px; object-fit: cover; object-position: 58% 50%; filter: contrast(1.06) saturate(.86) sepia(.14) brightness(.88)"></div>
+
+
+</div>
+
+
+<div class="grain" style="width: 390px; background-color: #efe5d8; color: #4a2c27; font-family: 'Jost', sans-serif; font-weight: 300; overflow-x: hidden">
+<section style="background: #f7efe2; border-bottom: 1px solid rgba(74,44,39,.18); padding: 88px 28px">
+  <div style="text-align: center; margin-bottom: 36px"><p style="margin: 0 0 12px; font-family: 'IM Fell English', serif; font-style: italic; font-size: 18px; letter-spacing: 0; color: #6b3a2e">stay &amp; food</p><h2 style="margin: 0; font-family: 'IM Fell English', serif; font-weight: 300; font-size: 33px; line-height: 1.1">Lounging by the water</h2><p style="margin: 14px 0 0; font-family: 'IM Fell English', serif; font-style: italic; font-size: 18px; line-height: 1.45">All accommodation is on site. You'll be sleeping by the waters.</p></div>
+  <h3 style="margin: 0 0 6px; font-family: 'IM Fell English', serif; font-weight: 400; font-size: 26px">Where you'll sleep</h3>
+  <p style="margin: 0 0 14px; font-family: 'IM Fell English', serif; font-style: italic; font-size: 18px; letter-spacing: 0; color: #6b3a2e">tipi tents</p>
+  <div style="display: grid; grid-template-columns: 1fr 1.65fr; gap: 6px; align-items: end; margin-bottom: 20px">
+    <img src="../media/oasis/v2/47061e56aa.webp" alt="The tent's open doorway, two beds glimpsed through the mesh" style="width: 100%; height: auto; aspect-ratio: 800 / 852; display: block">
+    <img src="../media/oasis/v2/9137f2fe83.webp" alt="Inside a bell tent: two single beds either side of the centre pole" style="width: 100%; height: auto; aspect-ratio: 822 / 532; display: block">
+  </div>
+  <p style="margin: 0; font-size: 16px; line-height: 1.8">Glamping tipis by the water, each with two beds and shared between two people. Around them, a palapa for shade and gathering, and bathrooms close by.</p>
+  <p style="margin: 20px 0 0; padding: 14px 16px; border-left: 2px solid #4a2c27; background: rgba(74,44,39,.05); font-family: 'IM Fell English', serif; font-style: italic; font-size: 16px; line-height: 1.5">Would you prefer a space of your own? A few private options are available at an extra cost, and they are very limited. Please ask us.</p>
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 56px"><img src="../media/oasis/v2/cbdd7edeaa.webp" alt="Cooking over the fire in the ranch kitchen" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover"><img src="../media/oasis/v2/7091aa9058.webp" alt="Friends laughing around a long table under the mango trees, set with a striped cloth and home-cooked dishes" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover"></div>
+  <h3 style="margin: 28px 0 12px; font-family: 'IM Fell English', serif; font-weight: 400; font-size: 26px">Fed by the land</h3>
+  <p style="margin: 0; font-size: 16px; line-height: 1.8">Lunch and dinner come from the rancho's kitchen, home cooked by a Mexican mama with food grown nearby, and shared around one long table. Breakfasts we make together, full of fruit and vegetables. Let us know about any dietary needs ahead of time, as the ranch buys ingredients especially for our group.</p>
+</section>
+
+<section id="m-pricing" style="background: #6b3a2e url(../media/grain.webp); background-blend-mode: multiply; color: #f3e9da; padding: 88px 28px; text-align: center">
+  <p style="margin: 0 0 10px; font-family: 'IM Fell English', serif; font-style: italic; font-size: 18px; color: #d8c4a0">sixteen places</p>
+  <h2 style="margin: 0; font-family: 'IM Fell English', serif; font-weight: 300; font-size: 33px; line-height: 1.1">Join us at the water</h2>
+  <p style="margin: 18px 0 44px; font-size: 15px; line-height: 1.75; opacity: .92">Every price includes accommodation, meals, and the daily entry fee that supports the conservation of El Refugio.</p>
+  <div style="position: relative; padding: 36px 20px 28px; background: #f3e9da url(../media/grain.webp); background-blend-mode: multiply; color: #4a2c27; outline: 1px solid rgba(74,44,39,.35); outline-offset: -8px"><p style="margin: 0; font-family: 'IM Fell English', serif; font-style: italic; font-size: 18px; color: #6b3a2e">early bird</p><p style="margin: 6px 0; font-family: 'IM Fell English', serif; font-size: 48px; line-height: 1">$680</p><p style="margin: 0; font-size: 13px">USD · until <strong style="font-weight: 600">Feb 28, 2027</strong></p></div>
+  <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 14px; padding: 20px; border: 1px solid rgba(243,233,218,.45); outline: 1px solid rgba(243,233,218,.2); outline-offset: -8px">
+    <div style="display: flex; flex-direction: column; gap: 4px; text-align: left"><p style="margin: 0; font-family: 'IM Fell English', serif; font-style: italic; font-size: 18px; color: #d8c4a0">regular</p><span style="font-size: 12px; opacity: .85">from March 1, 2027</span></div>
+    <span style="font-family: 'IM Fell English', serif; font-size: 35px; line-height: 1">$780</span>
+  </div>
+  <p style="margin: 26px 0 0; font-family: 'IM Fell English', serif; font-style: italic; font-size: 17px; line-height: 1.5">Reserving early helps us prepare the space with care, and saves you $100.</p>
+  <p style="margin: 24px 0 32px; font-size: 14px; line-height: 1.75; opacity: .85">Flights and the airport shuttle are not included. We'll help you arrange a shuttle to and from Los Cabos airport.</p>
+  <a href="https://docs.google.com/forms/d/1ow7PQaJ1oOuFO8rkJEd5pLHJytJVs_vfEiaYfqU1G6o/viewform" target="_blank" rel="noopener" style="display: block; padding: 20px 0; border-radius: 999px; background: #f3e9da; color: #6b3a2e; font-size: 13px; font-weight: 400; letter-spacing: .16em; text-transform: uppercase">Reserve your place →</a>
+</section>
+
+<section style="padding: 88px 28px"><div style="text-align: center; margin-bottom: 28px"><p style="margin: 0 0 12px; font-family: 'IM Fell English', serif; font-style: italic; font-size: 18px; color: #6b3a2e">questions</p><h2 style="margin: 0; font-family: 'IM Fell English', serif; font-weight: 300; font-size: 33px; line-height: 1.1">FAQ</h2><p style="margin: 12px 0 0; font-size: 12px; letter-spacing: .06em; color: #7a5a50">Tap a question to open it</p></div><details class="fq" style="border-top: 1px solid rgba(107,58,46,.3)"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 44px; padding: 18px 0; cursor: pointer; list-style: none"><span style="font-family: 'IM Fell English', serif; font-weight: 400; font-size: 19px; line-height: 1.3">Who is this for?</span><span class="ic" aria-hidden="true" style="flex: 0 0 auto; width: 32px; height: 32px; border: 1px solid #6b3a2e; color: #6b3a2e; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 18px">+</span></summary><p style="margin: 0; padding: 0 0 22px; font-size: 15px; line-height: 1.75">Dancers, makers, water creatures, dreamers, and anyone craving a long drink of creativity. You don't need a title or a portfolio, only curiosity and a desire to drop into co-creative play.</p></details><details class="fq" style="border-top: 1px solid rgba(107,58,46,.3)"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 44px; padding: 18px 0; cursor: pointer; list-style: none"><span style="font-family: 'IM Fell English', serif; font-weight: 400; font-size: 19px; line-height: 1.3">Do I need experience, art or swimming skills?</span><span class="ic" aria-hidden="true" style="flex: 0 0 auto; width: 32px; height: 32px; border: 1px solid #6b3a2e; color: #6b3a2e; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 18px">+</span></summary><p style="margin: 0; padding: 0 0 22px; font-size: 15px; line-height: 1.75">No, you don't. It helps to have some kind of somatic or movement practice behind you.</p><p style="margin: 0; padding: 0 0 22px; font-size: 15px; line-height: 1.75">No. Here, art is a way of listening and playing, open to anyone curious to make something with water, land and each other.</p><p style="margin: 0; padding: 0 0 22px; font-size: 15px; line-height: 1.75">Not at all. There's no deep diving or distance swimming. Our water practices are gentle, and you're always welcome to join from the shallows, or simply float.</p></details><details class="fq" style="border-top: 1px solid rgba(107,58,46,.3)"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 44px; padding: 18px 0; cursor: pointer; list-style: none"><span style="font-family: 'IM Fell English', serif; font-weight: 400; font-size: 19px; line-height: 1.3">What will we actually do all day?</span><span class="ic" aria-hidden="true" style="flex: 0 0 auto; width: 32px; height: 32px; border: 1px solid #6b3a2e; color: #6b3a2e; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 18px">+</span></summary><p style="margin: 0; padding: 0 0 22px; font-size: 15px; line-height: 1.75">OASIS is less about doing and more about being: in our bodies, in nature, and with each other. From that place of receptivity, we'll dance on land and in water, make art from whatever the canyon offers, and explore the territory with the guardians of El Refugio. In between, we'll share meals and take plenty of time to rest, wander and simply be.</p></details><details class="fq" style="border-top: 1px solid rgba(107,58,46,.3)"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 44px; padding: 18px 0; cursor: pointer; list-style: none"><span style="font-family: 'IM Fell English', serif; font-weight: 400; font-size: 19px; line-height: 1.3">What's the weather like in June?</span><span class="ic" aria-hidden="true" style="flex: 0 0 auto; width: 32px; height: 32px; border: 1px solid #6b3a2e; color: #6b3a2e; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 18px">+</span></summary><p style="margin: 0; padding: 0 0 22px; font-size: 15px; line-height: 1.75">Hot and dry during the day, with cooler evenings in the canyon. The reservoir is the perfect place to cool off.</p></details><details class="fq" style="border-top: 1px solid rgba(107,58,46,.3)"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 44px; padding: 18px 0; cursor: pointer; list-style: none"><span style="font-family: 'IM Fell English', serif; font-weight: 400; font-size: 19px; line-height: 1.3">How do I get there?</span><span class="ic" aria-hidden="true" style="flex: 0 0 auto; width: 32px; height: 32px; border: 1px solid #6b3a2e; color: #6b3a2e; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 18px">+</span></summary><p style="margin: 0; padding: 0 0 22px; font-size: 15px; line-height: 1.75">Fly into Los Cabos International Airport (SJD). From there it's about an hour and a half to El Refugio: north along the highway to the village of Santiago, then around 30 bumpy, beautiful minutes up a dirt road into San Dionisio Canyon. Think of the road as the start of slowing down. We'll help you share a shuttle with other participants.</p></details><div style="border-top: 1px solid rgba(107,58,46,.3)"></div></section>
+
+<section style="background: #efe5d8 url(../media/grain.webp); background-blend-mode: multiply; padding: 64px 14px 72px">
+  <p style="margin: 0 0 28px; text-align: center; font-family: 'IM Fell English', serif; font-style: italic; font-size: 18px; color: #6b3a2e">moments from the water</p>
+  <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px"><img src="../media/oasis/v2/c455c2b665.webp" alt="A woman standing on pale granite above the green pool, under a blue sky" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 55%; display: block; box-shadow: 0 4px 12px rgba(74,44,39,.14);"><img src="../media/oasis/v2/d98c9765be.webp" alt="Hands and bodies drifting in dark water" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; box-shadow: 0 4px 12px rgba(74,44,39,.14);"><img src="../media/oasis/v2/4b5b8ed5a8.webp" alt="Bodies resting together across sunlit granite by the water, a palm above" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 45%; display: block; box-shadow: 0 4px 12px rgba(74,44,39,.14);"><img src="../media/oasis/v2/e793e31c85.webp" alt="Two swimmers floating in dark water" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; box-shadow: 0 4px 12px rgba(74,44,39,.14);"><img src="../media/oasis/v2/cf1707bccf.webp" alt="Resting beneath the roots of a great tree" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; box-shadow: 0 4px 12px rgba(74,44,39,.14);"><img src="../media/oasis/v2/4b861b361c.webp" alt="A woman in a sun hat resting her hand on a grazing horse among boulders" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 55%; display: block; box-shadow: 0 4px 12px rgba(74,44,39,.14);"><img src="../media/oasis/v2/b033620e2d.webp" alt="Shallow clear water over sand and a pale boulder" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; box-shadow: 0 4px 12px rgba(74,44,39,.14);"><img src="../media/oasis/v2/8864bb84c8.webp" alt="A swimmer reaching up from dark water" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; box-shadow: 0 4px 12px rgba(74,44,39,.14);"><img src="../media/oasis/v2/9820387e08.webp" alt="Sand, stone and water under an evening sky" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; box-shadow: 0 4px 12px rgba(74,44,39,.14);"></div>
+</section>
+
+<section id="m-join" style="position: relative; height: 720px; background: url(../media/oasis/v2/7aaba6e578.webp) 30% 40% / cover; color: #4a2c27; text-align: center">
+  <div style="position: absolute; left: 0; right: 0; top: 96px; padding: 0 20px">
+    <h2 style="margin: 0; font-family: 'IM Fell English', serif; font-weight: 400; font-style: italic; font-size: 84px; line-height: 1; padding: .06em .12em .1em">oasis</h2>
+    <p style="display: inline-block; margin: 4px 0 0; padding: 12px 30px; font-weight: 500; font-size: 13px; line-height: 1.7; letter-spacing: .12em; text-transform: uppercase; color: #1f1214; background: radial-gradient(ellipse 50% 50% at 50% 50%, rgba(243,236,226,.62), rgba(243,236,226,0) 100%)">June 8 – 11, 2027<br>El Refugio<br>Baja California Sur, Mexico</p>
+    <a href="#m-pricing" style="display: block; margin: 20px 0 0; padding: 16px 0; border: 1px solid #4a2c27; border-radius: 999px; color: #4a2c27; font-size: 12px; font-weight: 400; letter-spacing: .14em; text-transform: uppercase; background: rgba(243,236,226,.4)">Reserve your place →</a>
+    <a href="https://docs.google.com/forms/d/1ow7PQaJ1oOuFO8rkJEd5pLHJytJVs_vfEiaYfqU1G6o/viewform" target="_blank" rel="noopener" style="display: block; margin: 12px 0 0; padding: 16px 0; border: 1px solid #4a2c27; border-radius: 999px; color: #f3e9da; font-size: 12px; font-weight: 400; letter-spacing: .14em; text-transform: uppercase; background: #4a2c27">Sign up</a>
+  </div>
+</section>
+
+<footer style="padding: 48px 28px 40px; display: flex; flex-direction: column; align-items: center; gap: 24px; text-align: center; font-size: 11px; letter-spacing: .1em; text-transform: uppercase">
+  <div style="display: flex; flex-direction: column; gap: 8px"><span style="display: inline-flex; align-items: center; gap: 14px;"><svg viewBox="0 0 100 100" width="48" height="48" aria-hidden="true" style="display: block; flex: 0 0 auto" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M52 49 c-3 -3 -8 -1 -8 3 c0 6 8 9 13 5 c7 -5 5 -16 -3 -20 c-10 -5 -22 2 -23 13 c-1 13 11 22 23 20 c10 -2 17 -10 18 -20" stroke-width="5.5"></path><path d="M37 21 c8 -6 20 -8 28 -4" stroke-width="7"></path><path d="M24 37 c-6 12 -4 26 6 36" stroke-width="7"></path><path d="M78 34 c4 6 5 13 3 20" stroke-width="6"></path><path d="M43 86 c6 -3 12 3 18 0" stroke-width="6"></path><circle cx="76" cy="70" r="4.5" fill="currentColor" stroke="none"></circle><circle cx="68" cy="79" r="2" fill="currentColor" stroke="none"></circle><circle cx="30" cy="18" r="3" fill="currentColor" stroke="none"></circle><circle cx="22" cy="25" r="2.6" stroke-width="1.6"></circle></svg><span style="font-family: 'IM Fell English', serif; font-size: 20px; letter-spacing: 0.16em; text-transform: uppercase; line-height: 1">Tidal Body</span></span><span>Gatherings · 2027</span></div>
+  <a href="#m-pricing" style="width: 100%; padding: 16px 0; border-radius: 999px; border: 1px solid #6b3a2e; background: transparent; color: #6b3a2e; font-weight: 400; letter-spacing: .14em">Join Oasis</a>
+  <div style="display: flex; gap: 28px"><a href="/remembrance/">Remembrance</a><a href="/oasis/">Oasis</a></div>
+</footer>
+
+</div>
+
+</div>
 <script>
-  (function () {
-    var cards = document.querySelectorAll('.pcard');
-    cards.forEach(function (card) {
-      var btn = card.querySelector('.toggle');
-      btn.addEventListener('click', function () {
-        var open = btn.getAttribute('aria-expanded') === 'true';
-        cards.forEach(function (c) {
-          var b = c.querySelector('.toggle');
-          b.setAttribute('aria-expanded', 'false');
-          b.querySelector('.lbl').textContent = 'Read more';
-          b.querySelector('.ic').textContent = '+';
-          c.querySelector('.back').hidden = true;
-          c.classList.remove('open');
+(function(){
+  var D=document.getElementById('desk'),M=document.getElementById('mob');
+  function fit(){
+    var w=document.documentElement.clientWidth;
+    if(w>=1024){D.style.display='block';M.style.display='none';D.style.zoom=w/1440;}
+    else{D.style.display='none';M.style.display='block';M.style.zoom=Math.min(w/390,1.8);}
+  }
+  fit(); addEventListener('resize',fit);
+  document.querySelectorAll('[data-toggle]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var id=b.getAttribute('data-toggle'),g=id[0];
+      document.querySelectorAll('[data-toggle^="'+g+'"]').forEach(function(o){
+        var oid=o.getAttribute('data-toggle'),p=document.querySelector('[data-panel="'+oid+'"]');
+        var open=(oid===id)&&p.hidden;
+        p.hidden=!open; o.setAttribute('aria-expanded',open);
+        o.querySelectorAll('span').forEach(function(s){
+          if(s.textContent==='Read more'||s.textContent==='Close')s.textContent=open?'Close':'Read more';
+          else if(s.textContent==='+'||s.textContent==='×')s.textContent=open?'×':'+';
         });
-        if (!open) {
-          btn.setAttribute('aria-expanded', 'true');
-          btn.querySelector('.lbl').textContent = 'Close';
-          btn.querySelector('.ic').textContent = '×';
-          card.querySelector('.back').hidden = false;
-          card.classList.add('open');
-        }
+        if(!o.querySelector('span')&&(o.textContent.trim()==='+'||o.textContent.trim()==='×'))o.textContent=open?'×':'+';
       });
     });
-    var bar = document.getElementById('ebar');
-    var closed = false;
-    try { closed = sessionStorage.getItem('oasis-ebar') === 'closed'; } catch (e) {}
-    if (bar && !closed && new Date() < new Date('2027-03-01T00:00:00-07:00')) {
-      bar.hidden = false;
-      bar.querySelector('.eb-x').addEventListener('click', function () {
-        bar.hidden = true;
-        try { sessionStorage.setItem('oasis-ebar', 'closed'); } catch (e) {}
-      });
-      var pricing = document.getElementById('pricing');
-      if (pricing && 'IntersectionObserver' in window) {
-        new IntersectionObserver(function (es) { bar.classList.toggle('away', es[0].isIntersecting); }, { threshold: 0.15 }).observe(pricing);
-      }
-    }
-    document.querySelectorAll('form[data-thanks]').forEach(function (form) {
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        var btn = form.querySelector('button');
-        btn.disabled = true;
-        fetch(form.action, { method: 'POST', mode: 'no-cors', body: new FormData(form) })
-          .then(function () { form.hidden = true; document.getElementById(form.dataset.thanks).hidden = false; })
-          .catch(function () { btn.disabled = false; document.getElementById(form.dataset.oops).hidden = false; });
-      });
-    });
-  })();
+  });
+  document.querySelectorAll('video').forEach(function(v){
+    function s(){v.defaultPlaybackRate=.7;v.playbackRate=.7;}
+    v.addEventListener('loadedmetadata',s);v.addEventListener('play',s);s();
+  });
+})();
 </script>
 </body>
 </html>
